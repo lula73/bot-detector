@@ -6,9 +6,9 @@ high-traffic Italian news websites and blocked there.
 
 | | |
 |---|---|
-| Addresses | **230,459** |
+| Addresses | **230,564** |
 | Networks | **1,720** |
-| Last update | 2026-11-29 05:01 UTC |
+| Last update | 2026-11-30 05:01 UTC |
 | Update frequency | once a day |
 
 This is the list we block with ourselves, published as it is. Use it the same
@@ -50,14 +50,14 @@ on them. The count is the number of entries in today's list.
 
 | Category | Addresses | Meaning |
 |---|---|---|
-| `vulnerability_scan` | 2,474 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
-| `honeypot` | 193,340 | Requested a decoy URL: one that no page links to and no reader reaches |
-| `user_agent_rotation` | 1,920 | One address presenting itself as many different browsers |
-| `http_tool` | 197 | Scripted HTTP client or headless browser, from a datacenter network |
-| `no_user_agent` | 33 | Requests with no User-Agent at all, from a datacenter network |
-| `datacenter_crawler` | 6,398 | Datacenter address crawling across many of our sites |
-| `behavior` | 12,367 | No single signal: the overall behaviour scored as a bot (see `score`) |
-| `manual` | 13,730 | Blocked by an operator |
+| `vulnerability_scan` | 2,472 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
+| `honeypot` | 193,356 | Requested a decoy URL: one that no page links to and no reader reaches |
+| `user_agent_rotation` | 1,953 | One address presenting itself as many different browsers |
+| `http_tool` | 192 | Scripted HTTP client or headless browser, from a datacenter network |
+| `no_user_agent` | 32 | Requests with no User-Agent at all, from a datacenter network |
+| `datacenter_crawler` | 6,481 | Datacenter address crawling across many of our sites |
+| `behavior` | 12,361 | No single signal: the overall behaviour scored as a bot (see `score`) |
+| `manual` | 13,717 | Blocked by an operator |
 | `network` | 1,720 | Whole network blocked by an operator |
 | `legacy` | 0 | Carried over from the previous version of this list |
 | `other` | 0 | Not classified |
@@ -74,15 +74,15 @@ Top countries:
 
 | Country | Addresses |
 |---|---|
-| US | 89,086 |
-| BR | 27,149 |
-| FR | 8,737 |
-| SG | 7,794 |
-| DE | 6,576 |
-| VN | 6,400 |
+| US | 89,154 |
+| BR | 27,154 |
+| FR | 8,745 |
+| SG | 7,795 |
+| DE | 6,588 |
+| VN | 6,401 |
 | RU | 5,733 |
 | AR | 5,641 |
-| GB | 4,369 |
+| GB | 4,370 |
 | HK | 3,390 |
 
 You can build a stricter list of your own from the CSV, for instance only
