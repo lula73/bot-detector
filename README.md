@@ -6,9 +6,9 @@ high-traffic Italian news websites and blocked there.
 
 | | |
 |---|---|
-| Addresses | **234,437** |
+| Addresses | **235,236** |
 | Networks | **1,720** |
-| Last update | 2026-12-12 05:08 UTC |
+| Last update | 2026-12-13 05:01 UTC |
 | Update frequency | once a day |
 
 This is the list we block with ourselves, published as it is. Use it the same
@@ -50,13 +50,13 @@ on them. The count is the number of entries in today's list.
 
 | Category | Addresses | Meaning |
 |---|---|---|
-| `vulnerability_scan` | 2,689 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
-| `honeypot` | 194,680 | Requested a decoy URL: one that no page links to and no reader reaches |
-| `user_agent_rotation` | 2,096 | One address presenting itself as many different browsers |
-| `http_tool` | 228 | Scripted HTTP client or headless browser, from a datacenter network |
+| `vulnerability_scan` | 2,712 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
+| `honeypot` | 194,757 | Requested a decoy URL: one that no page links to and no reader reaches |
+| `user_agent_rotation` | 2,117 | One address presenting itself as many different browsers |
+| `http_tool` | 227 | Scripted HTTP client or headless browser, from a datacenter network |
 | `no_user_agent` | 38 | Requests with no User-Agent at all, from a datacenter network |
-| `datacenter_crawler` | 7,207 | Datacenter address crawling across many of our sites |
-| `behavior` | 13,682 | No single signal: the overall behaviour scored as a bot (see `score`) |
+| `datacenter_crawler` | 7,336 | Datacenter address crawling across many of our sites |
+| `behavior` | 14,232 | No single signal: the overall behaviour scored as a bot (see `score`) |
 | `manual` | 13,817 | Blocked by an operator |
 | `network` | 1,720 | Whole network blocked by an operator |
 | `legacy` | 0 | Carried over from the previous version of this list |
@@ -74,16 +74,16 @@ Top countries:
 
 | Country | Addresses |
 |---|---|
-| US | 90,654 |
-| BR | 27,345 |
-| FR | 8,900 |
-| SG | 7,805 |
-| DE | 6,729 |
+| US | 90,861 |
+| BR | 27,489 |
+| FR | 8,857 |
+| SG | 7,806 |
+| DE | 6,873 |
 | VN | 6,449 |
 | RU | 5,764 |
-| AR | 5,696 |
-| GB | 4,411 |
-| HK | 3,390 |
+| AR | 5,704 |
+| GB | 4,463 |
+| HK | 3,391 |
 
 You can build a stricter list of your own from the CSV, for instance only
 `vulnerability_scan` and `honeypot`:
