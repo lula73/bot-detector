@@ -6,9 +6,9 @@ high-traffic Italian news websites and blocked there.
 
 | | |
 |---|---|
-| Addresses | **235,510** |
+| Addresses | **235,762** |
 | Networks | **1,720** |
-| Last update | 2026-12-14 05:01 UTC |
+| Last update | 2026-12-15 05:01 UTC |
 | Update frequency | once a day |
 
 This is the list we block with ourselves, published as it is. Use it the same
@@ -50,13 +50,13 @@ on them. The count is the number of entries in today's list.
 
 | Category | Addresses | Meaning |
 |---|---|---|
-| `vulnerability_scan` | 2,763 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
-| `honeypot` | 194,876 | Requested a decoy URL: one that no page links to and no reader reaches |
-| `user_agent_rotation` | 2,140 | One address presenting itself as many different browsers |
-| `http_tool` | 229 | Scripted HTTP client or headless browser, from a datacenter network |
+| `vulnerability_scan` | 2,774 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
+| `honeypot` | 195,092 | Requested a decoy URL: one that no page links to and no reader reaches |
+| `user_agent_rotation` | 2,125 | One address presenting itself as many different browsers |
+| `http_tool` | 233 | Scripted HTTP client or headless browser, from a datacenter network |
 | `no_user_agent` | 38 | Requests with no User-Agent at all, from a datacenter network |
 | `datacenter_crawler` | 7,360 | Datacenter address crawling across many of our sites |
-| `behavior` | 14,287 | No single signal: the overall behaviour scored as a bot (see `score`) |
+| `behavior` | 14,323 | No single signal: the overall behaviour scored as a bot (see `score`) |
 | `manual` | 13,817 | Blocked by an operator |
 | `network` | 1,720 | Whole network blocked by an operator |
 | `legacy` | 0 | Carried over from the previous version of this list |
@@ -74,15 +74,15 @@ Top countries:
 
 | Country | Addresses |
 |---|---|
-| US | 91,030 |
-| BR | 27,489 |
-| FR | 8,835 |
-| SG | 7,806 |
-| DE | 6,878 |
+| US | 91,261 |
+| BR | 27,490 |
+| FR | 8,827 |
+| SG | 7,807 |
+| DE | 6,887 |
 | VN | 6,449 |
 | RU | 5,765 |
 | AR | 5,704 |
-| GB | 4,463 |
+| GB | 4,465 |
 | HK | 3,392 |
 
 You can build a stricter list of your own from the CSV, for instance only
