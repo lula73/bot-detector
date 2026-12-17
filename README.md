@@ -6,9 +6,9 @@ high-traffic Italian news websites and blocked there.
 
 | | |
 |---|---|
-| Addresses | **236,280** |
+| Addresses | **236,394** |
 | Networks | **1,720** |
-| Last update | 2026-12-17 05:01 UTC |
+| Last update | 2026-12-17 12:47 UTC |
 | Update frequency | once a day |
 
 This is the list we block with ourselves, published as it is. Use it the same
@@ -50,13 +50,13 @@ on them. The count is the number of entries in today's list.
 
 | Category | Addresses | Meaning |
 |---|---|---|
-| `vulnerability_scan` | 2,797 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
-| `honeypot` | 195,411 | Requested a decoy URL: one that no page links to and no reader reaches |
+| `vulnerability_scan` | 2,802 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
+| `honeypot` | 195,475 | Requested a decoy URL: one that no page links to and no reader reaches |
 | `user_agent_rotation` | 2,182 | One address presenting itself as many different browsers |
 | `http_tool` | 237 | Scripted HTTP client or headless browser, from a datacenter network |
 | `no_user_agent` | 38 | Requests with no User-Agent at all, from a datacenter network |
-| `datacenter_crawler` | 7,362 | Datacenter address crawling across many of our sites |
-| `behavior` | 14,436 | No single signal: the overall behaviour scored as a bot (see `score`) |
+| `datacenter_crawler` | 7,367 | Datacenter address crawling across many of our sites |
+| `behavior` | 14,476 | No single signal: the overall behaviour scored as a bot (see `score`) |
 | `manual` | 13,817 | Blocked by an operator |
 | `network` | 1,720 | Whole network blocked by an operator |
 | `legacy` | 0 | Carried over from the previous version of this list |
@@ -74,11 +74,11 @@ Top countries:
 
 | Country | Addresses |
 |---|---|
-| US | 91,617 |
+| US | 91,716 |
 | BR | 27,490 |
-| FR | 8,827 |
+| FR | 8,829 |
 | SG | 7,809 |
-| DE | 6,916 |
+| DE | 6,918 |
 | VN | 6,449 |
 | RU | 5,765 |
 | AR | 5,704 |
