@@ -890,6 +890,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 100.33.157.17,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-06-20
 100.33.160.120,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-10-11,2027-06-20
 100.33.164.24,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-10-14,2027-06-20
+100.33.25.185,honeypot,5 requests to a decoy URL,,US,701,Verizon Business,2026-12-22,2027-06-20
 100.33.3.59,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-03-19
 100.33.53.18,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-06-20
 100.34.103.238,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-06-20
@@ -1334,6 +1335,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 101.47.36.24,vulnerability_scan,173 distinct exploit paths requested,100,SG,150436,Byteplus Pte. Ltd.,2026-10-05,2028-06-22
 101.47.37.211,vulnerability_scan,531 distinct exploit paths requested,100,SG,150436,Byteplus Pte. Ltd.,2026-09-27,2028-03-28
 101.47.50.196,vulnerability_scan,506 distinct exploit paths requested,100,SG,150436,Byteplus Pte. Ltd.,2026-10-28,2028-06-22
+101.50.81.6,honeypot,6 requests to a decoy URL,,PK,23674,Nayatel (Pvt) Ltd,2026-12-22,2027-06-20
 101.51.122.132,manual,blocked by an operator,,TH,23969,TOT Public Company Limited,2026-09-29,
 101.51.165.238,manual,blocked by an operator,,TH,23969,TOT Public Company Limited,2026-09-29,
 101.51.240.81,manual,blocked by an operator,,TH,23969,TOT Public Company Limited,2026-09-16,2027-03-15
@@ -1979,6 +1981,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 102.142.98.229,honeypot,5 requests to a decoy URL,,GA,36924,GVA Cote d'Ivoire SAS,2026-10-30,2027-06-20
 102.142.98.233,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,GA,36924,GVA Cote d'Ivoire SAS,2026-12-19,2027-03-19
 102.142.98.51,manual,blocked by an operator,,GA,36924,GVA Cote d'Ivoire SAS,2026-09-29,
+102.142.99.228,honeypot,5 requests to a decoy URL,,GA,36924,GVA Cote d'Ivoire SAS,2026-12-22,2027-06-20
 102.143.21.34,honeypot,6 requests to a decoy URL,,SL,328297,QCell (SL) Limited,2026-10-30,2027-06-20
 102.143.21.73,honeypot,5 requests to a decoy URL,,SL,328297,QCell (SL) Limited,2026-10-12,2027-06-20
 102.143.21.74,honeypot,5 requests to a decoy URL,,SL,328297,QCell (SL) Limited,2026-10-12,2027-06-20
@@ -2918,6 +2921,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 102.189.47.129,honeypot,5 requests to a decoy URL,,EG,24835,Vodafone Data,2026-10-31,2027-04-29
 102.190.184.172,honeypot,6 requests to a decoy URL,,EG,24835,Vodafone Data,2026-11-11,2027-05-10
 102.200.188.255,honeypot,6 requests to a decoy URL,,ZA,329126,IIP1 Pty Ltd,2026-12-22,2027-06-20
+102.200.190.51,honeypot,5 requests to a decoy URL,,ZA,329126,IIP1 Pty Ltd,2026-12-22,2027-06-20
 102.201.116.32,honeypot,21 requests to a decoy URL,,LY,329798,Orannge Libya for Telecommunication and Modern Technology,2026-10-11,2027-06-20
 102.201.137.150,honeypot,11 requests to a decoy URL,,KE,329341,Tatu Telecom Company SEZ Limited,2026-10-15,2027-06-20
 102.201.138.171,honeypot,6 requests to a decoy URL,,KE,329341,Tatu Telecom Company SEZ Limited,2026-10-11,2027-06-20
@@ -4573,6 +4577,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 102.64.160.114,honeypot,8 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-10-14,2027-06-20
 102.64.160.245,honeypot,6 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-10-15,2027-06-20
 102.64.160.29,honeypot,5 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-10-12,2027-06-20
+102.64.162.7,honeypot,5 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-12-22,2027-06-20
 102.64.162.84,honeypot,5 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-10-11,2027-06-20
 102.64.163.140,honeypot,5 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-10-15,2027-06-20
 102.64.163.239,honeypot,5 requests to a decoy URL,,TG,36924,GVA Cote d'Ivoire SAS,2026-11-11,2027-06-20
@@ -5620,6 +5625,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.112.131.140,honeypot,5 requests to a decoy URL,,BD,137542,Sayem Online Communication,2026-11-11,2027-06-20
 103.112.131.144,honeypot,5 requests to a decoy URL,,BD,137542,Sayem Online Communication,2026-11-05,2027-06-20
 103.112.131.22,manual,blocked by an operator,,BD,137542,Sayem Online Communication,2026-09-29,
+103.112.131.66,honeypot,6 requests to a decoy URL,,BD,137542,Sayem Online Communication,2026-12-22,2027-06-20
 103.112.131.68,honeypot,5 requests to a decoy URL,,BD,137542,Sayem Online Communication,2026-11-02,2027-06-20
 103.112.150.192,honeypot,6 requests to a decoy URL,,BD,137541,Royalnet,2026-10-13,2027-06-20
 103.112.206.241,honeypot,5 requests to a decoy URL,,BD,139841,STAR COMMUNICATION,2026-10-31,2027-06-20
@@ -7091,6 +7097,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.146.185.37,manual,blocked by an operator,,ID,139967,PT. Yasmin Amanah Media,2026-09-16,2027-06-20
 103.146.189.136,manual,blocked by an operator,,ID,58495,PT Parsaoran Global Datatrans,2026-09-16,2027-06-20
 103.146.2.74,honeypot,6 requests to a decoy URL,,BD,139832,Sylhet-Net Broadband,2026-10-11,2027-06-20
+103.146.2.78,honeypot,6 requests to a decoy URL,,BD,139832,Sylhet-Net Broadband,2026-12-22,2027-06-20
 103.146.218.173,manual,blocked by an operator,,NP,151396,Sajilo Net Pvt Ltd,2026-09-16,2027-06-20
 103.146.218.181,honeypot,6 requests to a decoy URL,,NP,151396,Sajilo Net Pvt Ltd,2026-10-13,2027-06-20
 103.146.218.39,honeypot,5 requests to a decoy URL,,NP,151396,Sajilo Net Pvt Ltd,2026-10-16,2027-06-20
@@ -7429,6 +7436,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.153.130.145,honeypot,6 requests to a decoy URL,,BD,140923,Global Link,2026-10-15,2027-06-20
 103.153.130.42,honeypot,6 requests to a decoy URL,,BD,140923,Global Link,2026-10-30,2027-06-20
 103.153.149.135,honeypot,6 requests to a decoy URL,,ID,64300,PT JARINGANKU SARANA NUSANTARA,2026-10-13,2027-06-20
+103.153.149.18,honeypot,6 requests to a decoy URL,,ID,64300,PT JARINGANKU SARANA NUSANTARA,2026-12-22,2027-06-20
 103.153.155.16,manual,blocked by an operator,,BD,140930,Pabna Cable Vision Dot Net,2026-09-29,
 103.153.155.18,honeypot,6 requests to a decoy URL,,BD,140930,Pabna Cable Vision Dot Net,2026-10-12,2027-06-20
 103.153.155.19,honeypot,5 requests to a decoy URL,,BD,140930,Pabna Cable Vision Dot Net,2026-10-13,2027-06-20
@@ -7471,6 +7479,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.153.199.66,manual,blocked by an operator,,BD,140957,Universal Multimedia Center,2026-09-16,2027-06-20
 103.153.210.45,manual,blocked by an operator,,BD,140962,IDEA TEC LTD,2026-09-29,
 103.153.210.48,honeypot,6 requests to a decoy URL,,BD,140962,IDEA TEC LTD,2026-10-30,2027-06-20
+103.153.211.120,honeypot,5 requests to a decoy URL,,BD,140962,IDEA TEC LTD,2026-12-22,2027-06-20
 103.153.211.159,manual,blocked by an operator,,BD,140962,IDEA TEC LTD,2026-09-29,
 103.153.211.80,honeypot,5 requests to a decoy URL,,BD,140962,IDEA TEC LTD,2026-11-11,2027-06-20
 103.153.211.92,honeypot,6 requests to a decoy URL,,BD,140962,IDEA TEC LTD,2026-10-13,2027-06-20
@@ -8884,6 +8893,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.189.126.176,honeypot,6 requests to a decoy URL,,PK,141380,New Millennium Network,2026-10-11,2027-06-20
 103.189.126.183,honeypot,6 requests to a decoy URL,,PK,141380,New Millennium Network,2026-11-09,2027-06-20
 103.189.127.234,behavior,"behavioural score 100.0: country_suspicious, high_host_path_entropy",100,PK,141380,New Millennium Network,2026-12-19,2027-06-17
+103.189.143.178,honeypot,6 requests to a decoy URL,,IN,138754,Kerala Vision Broad Band Private Limited,2026-12-22,2027-06-20
 103.189.144.208,honeypot,6 requests to a decoy URL,,BD,137493,ADAMDIGHI ONLINE,2026-10-11,2027-06-20
 103.189.145.222,honeypot,5 requests to a decoy URL,,BD,137493,ADAMDIGHI ONLINE,2026-10-14,2027-06-20
 103.189.158.118,honeypot,5 requests to a decoy URL,,BD,139009,Windstream Communication Limited,2026-10-13,2027-06-20
@@ -8902,6 +8912,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.189.201.142,honeypot,5 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-11-02,2027-06-20
 103.189.201.193,honeypot,6 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-11-03,2027-06-20
 103.189.207.139,honeypot,8 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-10-11,2027-06-20
+103.189.207.140,honeypot,6 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-12-22,2027-06-20
 103.189.207.141,honeypot,8 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-10-15,2027-06-20
 103.189.207.152,honeypot,6 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-10-13,2027-06-20
 103.189.207.154,honeypot,18 requests to a decoy URL,,ID,9341,PT INDONESIA COMNETS PLUS,2026-10-12,2027-06-20
@@ -9266,6 +9277,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.203.47.178,honeypot,6 requests to a decoy URL,,PK,149456,Orbit Networks Private Limited,2026-10-12,2027-06-20
 103.203.60.51,honeypot,8 requests to a decoy URL,,IN,55352,Microscan Internet Limited,2026-10-11,2027-06-20
 103.203.88.100,honeypot,13 requests to a decoy URL,,PK,131275,Logon Broadband Pvt. Limited,2026-10-11,2027-06-20
+103.204.121.151,honeypot,5 requests to a decoy URL,,DK,202914,Adeo Datacenter ApS,2026-12-22,2027-06-20
 103.204.190.35,manual,blocked by an operator,,IN,135718,DISHAWAVES INFONET PVT. LTD,2026-09-16,2027-03-15
 103.204.208.207,honeypot,5 requests to a decoy URL,,BD,58682,Level3 Carrier Ltd.,2026-11-02,2027-06-20
 103.204.208.72,honeypot,6 requests to a decoy URL,,BD,58682,Level3 Carrier Ltd.,2026-10-11,2027-06-20
@@ -9726,6 +9738,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.244.176.145,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-31,2027-06-20
 103.244.176.186,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-15,2027-06-20
 103.244.177.148,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-13,2027-06-20
+103.244.177.27,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-22,2027-06-20
 103.244.177.53,honeypot,8 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-14,2027-06-20
 103.244.178.75,honeypot,5 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-13,2027-06-20
 103.244.178.88,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-31,2027-04-29
@@ -9941,6 +9954,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 103.28.116.25,honeypot,22 requests to a decoy URL,,ID,55699,PT. Cemerlang Multimedia,2026-10-11,2027-06-20
 103.28.117.253,vulnerability_scan,14 distinct exploit paths requested,100,ID,55699,PT. Cemerlang Multimedia,2026-10-06,2028-06-22
 103.28.120.70,honeypot,8 requests to a decoy URL,,BD,63961,Bangladesh Research and Education Network (BdREN),2026-10-11,2027-06-20
+103.28.122.156,honeypot,6 requests to a decoy URL,,BD,63961,Bangladesh Research and Education Network (BdREN),2026-12-22,2027-06-20
 103.28.86.36,honeypot,6 requests to a decoy URL,,NP,58504,TECHMINDS NETWORKS PVT. LTD.,2026-10-14,2027-06-20
 103.28.86.59,honeypot,16 requests to a decoy URL,,NP,58504,TECHMINDS NETWORKS PVT. LTD.,2026-10-13,2027-06-20
 103.29.124.51,honeypot,6 requests to a decoy URL,,BD,38067,Radiant Communications Limited,2026-10-15,2027-06-20
@@ -17474,6 +17488,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 105.72.195.42,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-10-11,2027-06-20
 105.72.196.39,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-10-14,2027-06-20
 105.72.197.67,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-10-30,2027-04-28
+105.72.20.140,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-12-22,2027-06-20
 105.72.204.86,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-10-11,2027-06-20
 105.72.211.113,honeypot,5 requests to a decoy URL,,MA,36884,Wana Corporate,2026-11-07,2027-06-20
 105.72.215.236,honeypot,6 requests to a decoy URL,,MA,36884,Wana Corporate,2026-10-13,2027-06-20
@@ -17854,6 +17869,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 106.202.112.70,honeypot,5 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-10-31,2027-06-20
 106.202.149.76,honeypot,6 requests to a decoy URL,,IN,24560,"Bharti Airtel Ltd., Telemedia Services",2026-10-11,2027-06-20
 106.202.15.102,honeypot,5 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-10-30,2027-04-28
+106.202.18.190,honeypot,6 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-12-22,2027-06-20
 106.202.33.54,honeypot,8 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-11-02,2027-06-20
 106.202.35.131,honeypot,5 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-10-13,2027-06-20
 106.202.39.101,honeypot,5 requests to a decoy URL,,IN,45609,Bharti Airtel Ltd. AS for GPRS Service,2026-11-03,2027-05-02
@@ -22180,6 +22196,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 113.188.131.13,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-02,2027-05-01
 113.188.132.206,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-02,2027-06-20
 113.188.155.47,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-31,2027-06-20
+113.188.199.143,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-12-22,2027-06-20
 113.188.199.45,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-07,2027-06-20
 113.188.203.124,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-02,2027-06-20
 113.188.22.0,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-07,2027-06-20
@@ -23525,6 +23542,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 115.134.105.234,honeypot,29 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-10-11,2027-06-20
 115.134.105.251,honeypot,10 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-10-11,2027-06-20
 115.134.106.144,honeypot,6 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-10-14,2027-06-20
+115.134.106.209,honeypot,6 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-12-22,2027-06-20
 115.134.106.63,honeypot,5 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-11-10,2027-06-20
 115.134.107.101,honeypot,5 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-10-14,2027-06-20
 115.134.107.211,honeypot,5 requests to a decoy URL,,MY,4788,TM TECHNOLOGY SERVICES SDN. BHD.,2026-10-11,2027-06-20
@@ -25378,6 +25396,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 118.179.16.153,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-10-12,2027-06-20
 118.179.16.201,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-10-30,2027-06-20
 118.179.16.203,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-10-31,2027-06-20
+118.179.17.224,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-12-22,2027-06-20
 118.179.176.40,honeypot,6 requests to a decoy URL,,BD,23956,AmberIT Limited,2026-10-31,2027-06-20
 118.179.18.114,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-11-05,2027-06-20
 118.179.18.26,honeypot,6 requests to a decoy URL,,BD,58656,bdHUB Limited,2026-10-14,2027-06-20
@@ -26815,6 +26834,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 122.129.95.57,honeypot,27 requests to a decoy URL,,PK,147302,FALCON BROADBAND (PRIVATE) LIMITED,2026-10-11,2027-06-20
 122.129.95.59,honeypot,5 requests to a decoy URL,,PK,147302,FALCON BROADBAND (PRIVATE) LIMITED,2026-10-11,2027-06-20
 122.131.107.130,honeypot,17 requests to a decoy URL,,JP,2518,BIGLOBE Inc.,2026-11-02,2027-06-20
+122.148.192.142,honeypot,6 requests to a decoy URL,,AU,9443,Vocus Retail,2026-12-22,2027-06-20
 122.150.9.173,honeypot,5 requests to a decoy URL,,AU,9443,Vocus Retail,2026-10-14,2027-06-20
 122.152.48.100,honeypot,6 requests to a decoy URL,,BD,38562,Innovative Online Limited,2026-10-13,2027-06-20
 122.152.49.131,honeypot,5 requests to a decoy URL,,BD,38562,Innovative Online Limited,2026-11-05,2027-06-20
@@ -27003,6 +27023,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 123.16.228.188,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-30,2027-06-20
 123.16.23.144,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-03,2027-06-20
 123.16.231.90,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-30,2027-06-20
+123.16.232.80,honeypot,7 requests to a decoy URL,,VN,45899,VNPT Corp,2026-12-22,2027-06-20
 123.16.233.189,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-31,2027-06-20
 123.16.235.139,honeypot,7 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-15,2027-06-20
 123.16.236.231,manual,blocked by an operator,,VN,45899,VNPT Corp,2026-10-05,
@@ -27847,6 +27868,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 123.253.51.47,honeypot,8 requests to a decoy URL,,PH,136515,"Dasca Cable Services, Inc.",2026-10-13,2027-06-20
 123.253.65.138,manual,blocked by an operator,,BD,134806,Skyview Online Ltd,2026-09-29,
 123.253.65.142,honeypot,5 requests to a decoy URL,,BD,134806,Skyview Online Ltd,2026-10-31,2027-06-20
+123.253.65.177,honeypot,5 requests to a decoy URL,,BD,134806,Skyview Online Ltd,2026-12-22,2027-06-20
 123.253.65.243,honeypot,5 requests to a decoy URL,,BD,134806,Skyview Online Ltd,2026-11-09,2027-06-20
 123.253.95.20,honeypot,12 requests to a decoy URL,,PK,150371,Pace Telecom and Brodcasting Private Limited,2026-10-11,2027-06-20
 123.253.95.23,honeypot,5 requests to a decoy URL,,PK,150371,Pace Telecom and Brodcasting Private Limited,2026-10-12,2027-06-20
@@ -31043,6 +31065,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 136.227.110.53,honeypot,6 requests to a decoy URL,,US,399252,CVECFIBER,2026-10-14,2027-06-20
 136.227.117.127,honeypot,6 requests to a decoy URL,,US,399252,CVECFIBER,2026-10-13,2027-06-20
 136.227.99.172,honeypot,6 requests to a decoy URL,,US,399252,CVECFIBER,2026-10-13,2027-06-20
+136.228.104.111,honeypot,5 requests to a decoy URL,,US,53449,OEC Fiber,2026-12-22,2027-06-20
 136.228.130.5,honeypot,6 requests to a decoy URL,,KH,131207,"SINET, Cambodia's specialist Internet and Telecom Service Provider.",2026-10-31,2027-06-20
 136.228.158.83,honeypot,6 requests to a decoy URL,,KH,131207,"SINET, Cambodia's specialist Internet and Telecom Service Provider.",2026-10-30,2027-06-20
 136.234.167.1,behavior,"behavioural score 100.0: rpm_very_high, hosting_datacenter",100,IE,44559,It Hostline Ltd,2026-12-22,2027-03-22
@@ -31549,6 +31572,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 138.117.220.89,honeypot,5 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-11-03,2027-06-20
 138.117.221.146,honeypot,10 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-10-13,2027-06-20
 138.117.221.17,manual,blocked by an operator,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-10-06,2027-06-20
+138.117.222.107,honeypot,5 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-12-22,2027-06-20
 138.117.222.142,honeypot,5 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-10-31,2027-06-20
 138.117.222.6,honeypot,6 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-10-13,2027-06-20
 138.117.223.42,honeypot,10 requests to a decoy URL,,BR,28210,GIGA MAIS FIBRA TELECOMUNICACOES S.A.,2026-10-15,2027-06-20
@@ -32626,6 +32650,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 138.255.93.159,honeypot,6 requests to a decoy URL,,BR,262380,Rontel LTDA,2026-10-14,2027-06-20
 138.255.93.222,honeypot,16 requests to a decoy URL,,BR,262380,Rontel LTDA,2026-10-12,2027-06-20
 138.255.93.253,honeypot,26 requests to a decoy URL,,BR,262380,Rontel LTDA,2026-10-11,2027-06-20
+138.28.41.77,honeypot,5 requests to a decoy URL,,US,393238,"ImOn Communications, LLC",2026-12-22,2027-06-20
 138.28.58.81,honeypot,5 requests to a decoy URL,,US,393238,"ImOn Communications, LLC",2026-10-31,2027-06-20
 138.36.101.239,honeypot,6 requests to a decoy URL,,BR,264599,SYNCONTEL TELECOMUNICACOES LTDA,2026-10-30,2027-06-20
 138.36.103.161,honeypot,25 requests to a decoy URL,,BR,264599,SYNCONTEL TELECOMUNICACOES LTDA,2026-10-11,2027-06-20
@@ -34860,6 +34885,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 14.172.19.53,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-12,2027-06-20
 14.172.191.204,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-15,2027-06-20
 14.172.198.31,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-14,2027-05-13
+14.172.2.5,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-12-22,2027-06-20
 14.172.212.5,honeypot,6 requests to a decoy URL,,VN,45899,VNPT Corp,2026-10-12,2027-06-20
 14.172.218.163,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-11-11,2027-05-10
 14.172.23.42,honeypot,5 requests to a decoy URL,,VN,45899,VNPT Corp,2026-12-02,2027-05-31
@@ -37843,6 +37869,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 141.164.199.92,manual,blocked by an operator,,SA,25019,Saudi Telecom Company JSC,2026-09-16,2027-03-15
 141.164.210.249,honeypot,34 requests to a decoy URL,,SA,25019,Saudi Telecom Company JSC,2026-10-11,2027-06-20
 141.164.212.49,honeypot,6 requests to a decoy URL,,SA,25019,Saudi Telecom Company JSC,2026-10-31,2027-04-29
+141.164.216.66,honeypot,5 requests to a decoy URL,,SA,25019,Saudi Telecom Company JSC,2026-12-22,2027-06-20
 141.164.225.25,honeypot,6 requests to a decoy URL,,SA,25019,Saudi Telecom Company JSC,2026-10-30,2027-04-28
 141.164.253.84,honeypot,12 requests to a decoy URL,,SA,25019,Saudi Telecom Company JSC,2026-10-12,2027-06-20
 141.164.84.162,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,US,64267,Sprious LLC,2026-11-17,2027-03-22
@@ -40128,6 +40155,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 143.44.144.100,honeypot,6 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-10-31,2027-06-20
 143.44.144.120,honeypot,6 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-11-02,2027-06-20
 143.44.144.224,honeypot,5 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-10-31,2027-06-20
+143.44.144.61,honeypot,6 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-12-22,2027-06-20
 143.44.144.91,honeypot,6 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-10-13,2027-06-20
 143.44.144.99,honeypot,5 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-11-03,2027-06-20
 143.44.145.126,honeypot,5 requests to a decoy URL,,PH,17639,Converge ICT Solutions Inc.,2026-10-12,2027-06-20
@@ -41682,6 +41710,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 149.34.242.27,honeypot,5 requests to a decoy URL,,IE,212238,Datacamp Limited,2026-11-08,2027-06-20
 149.34.242.45,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,IE,212238,Datacamp Limited,2026-12-12,2027-03-22
 149.34.244.160,honeypot,10 requests to a decoy URL,,NL,212238,Datacamp Limited,2026-10-12,2027-06-20
+149.34.250.37,honeypot,6 requests to a decoy URL,,US,212238,Datacamp Limited,2026-12-22,2027-06-20
 149.36.17.84,honeypot,5 requests to a decoy URL,,GB,41354,ITS Technology Group Limited,2026-10-14,2027-06-20
 149.36.244.185,honeypot,6 requests to a decoy URL,,ES,209087,Oeste Digital S.L.,2026-10-15,2027-06-20
 149.36.51.13,honeypot,8 requests to a decoy URL,,NL,212238,Datacamp Limited,2026-10-14,2027-06-20
@@ -42907,6 +42936,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 152.110.225.126,honeypot,8 requests to a decoy URL,,ZA,20011,Dimension Data,2026-10-13,2027-06-20
 152.110.225.202,honeypot,6 requests to a decoy URL,,ZA,20011,Dimension Data,2026-12-02,2027-06-20
 152.110.226.163,honeypot,7 requests to a decoy URL,,ZA,20011,Dimension Data,2026-10-11,2027-06-20
+152.110.226.91,honeypot,6 requests to a decoy URL,,ZA,20011,Dimension Data,2026-12-22,2027-06-20
 152.110.227.246,honeypot,14 requests to a decoy URL,,ZA,20011,Dimension Data,2026-10-13,2027-06-20
 152.110.232.131,honeypot,6 requests to a decoy URL,,ZA,20011,Dimension Data,2026-11-14,2027-06-20
 152.110.233.58,honeypot,31 requests to a decoy URL,,ZA,20011,Dimension Data,2026-10-11,2027-06-20
@@ -43154,7 +43184,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 152.230.21.200,honeypot,6 requests to a decoy URL,,CL,18822,Manquehuenet,2026-10-14,2027-06-20
 152.230.233.107,honeypot,5 requests to a decoy URL,,CL,14259,Gtd Internet S.A.,2026-11-21,2027-06-20
 152.230.238.132,honeypot,47 requests to a decoy URL,,CL,18822,Manquehuenet,2026-10-11,2027-06-20
-152.230.32.229,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,CL,14259,Gtd Internet S.A.,2026-12-19,2027-03-19
+152.230.32.229,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,CL,14259,Gtd Internet S.A.,2026-12-19,2027-03-22
 152.230.52.221,honeypot,5 requests to a decoy URL,,CL,18822,Manquehuenet,2026-10-31,2027-06-20
 152.230.55.153,honeypot,6 requests to a decoy URL,,CL,18822,Manquehuenet,2026-10-30,2027-06-20
 152.230.77.152,honeypot,6 requests to a decoy URL,,CL,18822,Manquehuenet,2026-10-13,2027-06-20
@@ -43534,6 +43564,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 152.56.160.131,honeypot,5 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-10-14,2027-06-20
 152.56.168.204,honeypot,5 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-10-30,2027-06-20
 152.56.175.151,honeypot,8 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-10-31,2027-04-29
+152.56.177.59,honeypot,6 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-12-22,2027-06-20
 152.56.180.111,honeypot,7 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-10-13,2027-06-20
 152.56.183.145,honeypot,5 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-11-13,2027-06-20
 152.56.2.155,honeypot,6 requests to a decoy URL,,IN,55836,Reliance Jio Infocomm Limited,2026-10-12,2027-06-20
@@ -44081,6 +44112,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 153.51.238.239,honeypot,6 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-14,2027-06-20
 153.51.238.46,honeypot,5 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-30,2027-06-20
 153.51.238.82,honeypot,6 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-12,2027-06-20
+153.51.238.83,honeypot,6 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-12-22,2027-06-20
 153.51.238.85,honeypot,6 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-15,2027-06-20
 153.51.238.87,honeypot,8 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-13,2027-06-20
 153.51.238.88,honeypot,6 requests to a decoy URL,,VE,264628,"CORPORACION FIBEX TELECOM, C.A.",2026-10-12,2027-06-20
@@ -48468,6 +48500,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 158.181.41.109,honeypot,12 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-15,2027-06-20
 158.181.41.11,honeypot,6 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-12,2027-06-20
 158.181.41.118,honeypot,8 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-13,2027-06-20
+158.181.41.119,honeypot,6 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-12-22,2027-06-20
 158.181.41.133,honeypot,6 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-15,2027-06-20
 158.181.41.139,honeypot,40 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-11,2027-06-20
 158.181.41.182,honeypot,12 requests to a decoy URL,,AZ,8814,Aztelekom LLC,2026-10-13,2027-06-20
@@ -51358,6 +51391,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 164.163.148.245,honeypot,6 requests to a decoy URL,,BR,262868,Itnet ltda,2026-10-11,2027-06-20
 164.163.148.247,honeypot,12 requests to a decoy URL,,BR,262868,Itnet ltda,2026-10-14,2027-06-20
 164.163.148.91,honeypot,5 requests to a decoy URL,,BR,262868,Itnet ltda,2026-10-14,2027-06-20
+164.163.149.20,honeypot,5 requests to a decoy URL,,BR,262868,Itnet ltda,2026-12-22,2027-06-20
 164.163.150.122,honeypot,6 requests to a decoy URL,,BR,262868,Itnet ltda,2026-11-08,2027-06-20
 164.163.150.165,honeypot,7 requests to a decoy URL,,BR,262868,Itnet ltda,2026-10-11,2027-06-20
 164.163.150.20,manual,blocked by an operator,,BR,262868,Itnet ltda,2026-10-05,
@@ -59396,6 +59430,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 170.78.81.51,honeypot,5 requests to a decoy URL,,BR,263073,DTEL TELECOM,2026-11-09,2027-06-20
 170.78.82.161,manual,blocked by an operator,,BR,263073,DTEL TELECOM,2026-10-05,
 170.78.83.50,honeypot,6 requests to a decoy URL,,BR,263073,DTEL TELECOM,2026-10-31,2027-06-20
+170.78.98.0,honeypot,5 requests to a decoy URL,,BR,266269,MV TELECOM,2026-12-22,2027-06-20
 170.78.98.9,honeypot,5 requests to a decoy URL,,BR,266269,MV TELECOM,2026-10-30,2027-06-20
 170.79.113.124,honeypot,5 requests to a decoy URL,,BR,266288,LEANDRO BETOVO SANTOS DE ALBUQUERQUE-ME,2026-10-30,2027-06-20
 170.79.114.34,honeypot,6 requests to a decoy URL,,BR,266288,LEANDRO BETOVO SANTOS DE ALBUQUERQUE-ME,2026-10-31,2027-04-29
@@ -69905,6 +69940,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 173.244.159.149,honeypot,6 requests to a decoy URL,,KZ,21299,Kar-Tel LLC,2026-11-03,2027-06-20
 173.244.237.19,honeypot,6 requests to a decoy URL,,US,22709,"North State Telephone, LLC",2026-10-14,2027-06-20
 173.245.202.4,honeypot,6 requests to a decoy URL,,US,62651,"Strong Technology, LLC.",2026-12-01,2027-06-20
+173.245.209.65,honeypot,5 requests to a decoy URL,,AU,140952,"Strong Technology, LLC",2026-12-22,2027-06-20
 173.246.25.30,honeypot,6 requests to a decoy URL,,CA,1403,EBOX,2026-11-09,2027-06-20
 173.247.144.40,honeypot,24 requests to a decoy URL,,CA,40788,Start Communications,2026-11-02,2027-06-20
 173.249.17.87,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,FR,51167,Contabo GmbH,2026-09-13,2027-03-22
@@ -70009,6 +70045,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 173.69.154.78,honeypot,5 requests to a decoy URL,,US,701,Verizon Business,2026-10-30,2027-06-20
 173.69.175.136,honeypot,8 requests to a decoy URL,,US,701,Verizon Business,2026-10-11,2027-06-20
 173.71.136.41,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-10-12,2027-06-20
+173.71.85.231,honeypot,5 requests to a decoy URL,,US,701,Verizon Business,2026-12-22,2027-06-20
 173.72.171.102,honeypot,7 requests to a decoy URL,,US,701,Verizon Business,2026-11-15,2027-06-20
 173.73.111.201,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-06-20
 173.73.186.24,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-10-15,2027-06-20
@@ -70765,7 +70802,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 175.107.245.239,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-11-14,2027-06-20
 175.107.245.251,honeypot,8 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-13,2027-06-20
 175.107.245.89,behavior,"behavioural score 100.0: country_suspicious, high_host_path_entropy",100,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-18,2027-06-17
-175.107.246.151,behavior,"behavioural score 100.0: country_suspicious, high_host_path_entropy",100,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-18,2027-06-17
+175.107.246.151,behavior,"behavioural score 100.0: country_suspicious, high_host_path_entropy",100,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-18,2027-06-20
 175.107.246.20,honeypot,5 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-21,2027-06-19
 175.107.246.76,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-15,2027-06-20
 175.107.247.252,honeypot,6 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-31,2027-06-20
@@ -73193,6 +73230,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 176.96.249.5,honeypot,5 requests to a decoy URL,,KZ,208448,TTK LLP,2026-10-31,2027-06-20
 176.97.111.98,honeypot,6 requests to a decoy URL,,RU,47236,CityLink Ltd,2026-11-08,2027-06-20
 176.97.129.93,honeypot,52 requests to a decoy URL,,RU,29124,Iskratelecom JSC,2026-10-11,2027-06-20
+176.97.130.53,honeypot,6 requests to a decoy URL,,RU,29124,Iskratelecom JSC,2026-12-22,2027-06-20
 176.97.170.78,honeypot,34 requests to a decoy URL,,RU,57333,KaspiyTelekom Ltd.,2026-10-11,2027-06-20
 176.97.171.221,honeypot,49 requests to a decoy URL,,RU,57333,KaspiyTelekom Ltd.,2026-10-11,2027-06-20
 176.97.174.63,honeypot,6 requests to a decoy URL,,RU,57333,KaspiyTelekom Ltd.,2026-11-06,2027-06-20
@@ -73439,6 +73477,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.100.124.212,honeypot,8 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-14,2027-06-20
 177.100.125.122,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-11-03,2027-06-20
 177.100.125.29,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
+177.100.125.43,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 177.100.132.12,honeypot,24 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
 177.100.227.72,honeypot,23 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
 177.100.56.239,honeypot,10 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
@@ -74635,6 +74674,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.137.82.74,honeypot,16 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-15,2027-06-20
 177.137.82.98,honeypot,6 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-13,2027-06-20
 177.137.83.0,honeypot,6 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-15,2027-06-20
+177.137.83.102,honeypot,6 requests to a decoy URL,,BR,262700,VERO S.A,2026-12-22,2027-06-20
 177.137.83.110,honeypot,20 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-14,2027-06-20
 177.137.83.113,honeypot,10 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-16,2027-06-20
 177.137.83.115,honeypot,6 requests to a decoy URL,,BR,262700,VERO S.A,2026-10-12,2027-06-20
@@ -75295,6 +75335,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.182.223.213,honeypot,8 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-11-13,2027-06-20
 177.182.223.246,honeypot,19 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-14,2027-06-20
 177.182.223.31,honeypot,20 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
+177.182.223.4,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 177.182.223.43,honeypot,14 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
 177.182.223.72,honeypot,8 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
 177.182.223.82,honeypot,8 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
@@ -76341,6 +76382,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.222.61.21,honeypot,5 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-31,2027-06-20
 177.222.61.240,honeypot,26 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-11-02,2027-06-20
 177.222.62.149,honeypot,8 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-31,2027-06-20
+177.222.62.235,honeypot,5 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-12-22,2027-06-20
 177.222.62.237,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-11-03,2027-06-20
 177.222.62.246,honeypot,5 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-11,2027-06-20
 177.222.63.126,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-31,2027-06-20
@@ -76348,6 +76390,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.222.63.248,honeypot,8 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-31,2027-06-20
 177.222.63.54,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-11-03,2027-06-20
 177.222.63.85,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-15,2027-06-20
+177.222.63.99,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-12-22,2027-06-20
 177.222.98.196,honeypot,9 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-11-01,2027-06-20
 177.222.98.199,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-31,2027-06-20
 177.222.98.63,honeypot,6 requests to a decoy URL,,BO,27882,Telefonica Celular de Bolivia S.A.,2026-10-13,2027-06-20
@@ -76366,6 +76409,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.223.110.15,manual,blocked by an operator,,BR,270814,ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA,2026-10-06,2027-06-20
 177.223.110.61,honeypot,5 requests to a decoy URL,,BR,270814,ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA,2026-10-14,2027-06-20
 177.223.120.59,honeypot,6 requests to a decoy URL,,BR,262360,NEDEL TELECOM,2026-10-13,2027-06-20
+177.223.124.231,honeypot,6 requests to a decoy URL,,BR,262360,NEDEL TELECOM,2026-12-22,2027-06-20
 177.223.128.213,honeypot,5 requests to a decoy URL,,BR,271000,MM NET,2026-10-31,2027-06-20
 177.223.132.231,honeypot,5 requests to a decoy URL,,BR,271001,Yepnet Tecnologia Eireli,2026-11-08,2027-06-20
 177.223.132.251,honeypot,10 requests to a decoy URL,,BR,271001,Yepnet Tecnologia Eireli,2026-10-14,2027-06-20
@@ -77490,7 +77534,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.38.92.219,honeypot,8 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-12,2027-06-20
 177.38.92.223,honeypot,33 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-11,2027-06-20
 177.38.92.51,manual,blocked by an operator,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-06,2027-06-20
-177.38.92.90,honeypot,6 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-31,2027-04-29
+177.38.92.90,honeypot,6 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-31,2027-06-20
 177.38.93.215,honeypot,5 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-12,2027-06-20
 177.38.93.227,honeypot,5 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-11-13,2027-06-20
 177.38.93.93,honeypot,6 requests to a decoy URL,,BR,263305,NET.COM TELECOMUNICACOES EIRELI,2026-10-31,2027-06-20
@@ -77964,6 +78008,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 177.53.145.112,honeypot,37 requests to a decoy URL,,BR,262468,Natel Telecom Ltda. - ME,2026-10-11,2027-06-20
 177.53.145.132,honeypot,5 requests to a decoy URL,,BR,262468,Natel Telecom Ltda. - ME,2026-11-09,2027-06-20
 177.53.153.226,honeypot,8 requests to a decoy URL,,PE,270007,MORENO YANOC NEMIAS BERNARDO,2026-10-14,2027-06-20
+177.53.154.252,honeypot,6 requests to a decoy URL,,PE,270007,MORENO YANOC NEMIAS BERNARDO,2026-12-22,2027-06-20
 177.53.155.98,honeypot,5 requests to a decoy URL,,PE,270007,MORENO YANOC NEMIAS BERNARDO,2026-10-31,2027-06-20
 177.53.162.124,honeypot,5 requests to a decoy URL,,BR,273683,ALLREDE TELECOM LTDA,2026-11-03,2027-06-20
 177.53.182.143,honeypot,14 requests to a decoy URL,,BR,271020,Adrianopolis Solucao Tecnologica Ltda,2026-10-14,2027-06-20
@@ -81617,6 +81662,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.108.146.86,honeypot,8 requests to a decoy URL,,BR,262973,Max Telecomunicacoes Ltda,2026-10-31,2027-04-29
 179.108.154.106,honeypot,20 requests to a decoy URL,,BR,262973,Max Telecomunicacoes Ltda,2026-10-11,2027-06-20
 179.108.160.191,honeypot,6 requests to a decoy URL,,BR,28642,Contato Internet Ltda,2026-10-12,2027-06-20
+179.108.160.29,honeypot,6 requests to a decoy URL,,BR,28642,Contato Internet Ltda,2026-12-22,2027-06-20
 179.108.161.57,honeypot,6 requests to a decoy URL,,BR,28642,Contato Internet Ltda,2026-10-12,2027-06-20
 179.108.165.144,honeypot,8 requests to a decoy URL,,BR,28642,Contato Internet Ltda,2026-10-12,2027-06-20
 179.108.165.91,honeypot,5 requests to a decoy URL,,BR,28642,Contato Internet Ltda,2026-10-31,2027-06-20
@@ -82009,6 +82055,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.124.196.66,honeypot,36 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-10-11,2027-06-20
 179.124.196.70,honeypot,8 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-10-13,2027-06-20
 179.124.196.87,honeypot,17 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-10-11,2027-06-20
+179.124.199.104,honeypot,6 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-12-22,2027-06-20
 179.124.199.154,honeypot,6 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-11-08,2027-06-20
 179.124.199.16,honeypot,6 requests to a decoy URL,,BR,262539,DUNET LTDA,2026-10-14,2027-06-20
 179.124.213.92,honeypot,7 requests to a decoy URL,,BR,271616,CONEXAO WEB - SOLUCOES EM REDES E TELECOMUNICACOES,2026-10-12,2027-06-20
@@ -82540,6 +82587,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.164.82.216,honeypot,16 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-11-02,2027-05-01
 179.165.0.107,honeypot,12 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-10-14,2027-06-20
 179.165.118.167,honeypot,8 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-10-11,2027-06-20
+179.165.133.120,honeypot,6 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-12-22,2027-06-20
 179.165.167.21,honeypot,10 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-10-13,2027-06-20
 179.165.21.224,honeypot,11 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-11-02,2027-05-01
 179.165.35.100,honeypot,52 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-10-11,2027-06-20
@@ -82821,6 +82869,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.189.96.207,honeypot,8 requests to a decoy URL,,BR,28201,Companhia Itabirana Telecomunicacoes Ltda,2026-10-13,2027-06-20
 179.19.237.224,honeypot,5 requests to a decoy URL,,CO,271773,PARTNERS TELECOM COLOMBIA SAS,2026-10-11,2027-06-20
 179.190.105.154,honeypot,6 requests to a decoy URL,,BR,28343,UNIFIQUE TELECOMUNICACOES S/A,2026-10-15,2027-06-20
+179.190.113.53,honeypot,5 requests to a decoy URL,,BR,28343,UNIFIQUE TELECOMUNICACOES S/A,2026-12-22,2027-06-20
 179.190.114.109,honeypot,5 requests to a decoy URL,,BR,28343,UNIFIQUE TELECOMUNICACOES S/A,2026-11-08,2027-06-20
 179.190.114.142,honeypot,25 requests to a decoy URL,,BR,28343,UNIFIQUE TELECOMUNICACOES S/A,2026-10-11,2027-06-20
 179.190.115.118,honeypot,6 requests to a decoy URL,,BR,28343,UNIFIQUE TELECOMUNICACOES S/A,2026-10-14,2027-06-20
@@ -83109,12 +83158,14 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.217.231.86,honeypot,8 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-13,2027-06-20
 179.217.239.135,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-11-08,2027-06-20
 179.217.93.99,honeypot,18 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
+179.218.124.147,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 179.218.13.103,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-11-12,2027-06-20
 179.218.15.241,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-31,2027-06-20
 179.218.15.92,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-09,2027-06-20
 179.218.18.0,honeypot,14 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-15,2027-06-20
 179.218.21.1,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-31,2027-06-20
 179.218.21.117,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-31,2027-06-20
+179.218.22.194,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 179.218.22.208,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-31,2027-06-20
 179.218.22.223,honeypot,26 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
 179.218.22.44,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-30,2027-04-28
@@ -83751,6 +83802,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.238.101.200,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,AR,14593,Space Exploration Technologies Corporation,2026-12-12,2027-03-22
 179.238.103.124,honeypot,5 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-11-09,2027-06-20
 179.238.113.18,honeypot,6 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-10-15,2027-06-20
+179.238.119.54,honeypot,6 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-12-22,2027-06-20
 179.238.15.146,honeypot,5 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-11-01,2027-06-20
 179.238.15.38,honeypot,6 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-11-02,2027-06-20
 179.238.17.132,honeypot,12 requests to a decoy URL,,BR,14593,Space Exploration Technologies Corporation,2026-11-02,2027-05-01
@@ -83932,6 +83984,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.255.61.146,honeypot,26 requests to a decoy URL,,BR,8167,V tal,2026-10-11,2027-06-20
 179.255.71.73,honeypot,6 requests to a decoy URL,,BR,8167,V tal,2026-10-14,2027-06-20
 179.26.123.19,honeypot,6 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-10-30,2027-04-28
+179.26.128.55,honeypot,6 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-12-22,2027-06-20
 179.26.177.241,honeypot,10 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-10-15,2027-06-20
 179.26.24.147,honeypot,5 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-11-15,2027-05-14
 179.27.92.140,honeypot,5 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-10-30,2027-06-20
@@ -84494,6 +84547,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 179.51.157.244,honeypot,30 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-10-11,2027-06-20
 179.51.157.249,honeypot,10 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-10-12,2027-06-20
 179.51.158.197,honeypot,6 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-11-14,2027-06-20
+179.51.158.217,honeypot,6 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-12-22,2027-06-20
 179.51.158.250,honeypot,10 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-10-12,2027-06-20
 179.51.159.228,honeypot,8 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-10-14,2027-06-20
 179.51.159.239,honeypot,8 requests to a decoy URL,,BR,271182,SEGNET TELECOMUNICACOES LTDA,2026-10-11,2027-06-20
@@ -87699,6 +87753,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 181.169.100.146,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-12,2027-06-20
 181.169.118.128,honeypot,5 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-13,2027-06-20
 181.169.119.233,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-02,2027-05-01
+181.169.125.224,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-12-22,2027-06-20
 181.169.133.127,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-09,2027-06-20
 181.169.138.112,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-05,2027-06-20
 181.169.176.51,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-11,2027-06-20
@@ -87747,6 +87802,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 181.173.154.218,honeypot,8 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-13,2027-06-20
 181.173.16.148,honeypot,6 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-11,2027-06-20
 181.173.163.93,honeypot,6 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-15,2027-06-20
+181.173.192.246,honeypot,5 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-12-22,2027-06-20
 181.173.203.67,honeypot,6 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-13,2027-06-20
 181.173.211.89,honeypot,7 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-31,2027-04-29
 181.173.234.24,honeypot,5 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-13,2027-06-20
@@ -89646,6 +89702,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 181.45.117.6,honeypot,14 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-11,2027-06-20
 181.45.117.66,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-15,2027-06-20
 181.45.117.67,honeypot,8 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-13,2027-06-20
+181.45.120.52,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-12-22,2027-06-20
 181.45.132.118,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-13,2027-06-20
 181.45.132.142,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-13,2027-06-20
 181.45.132.151,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-12,2027-06-20
@@ -91733,6 +91790,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 184.58.32.151,manual,blocked by an operator,,US,10796,Charter Communications Inc,2026-09-20,2027-06-20
 184.58.97.139,manual,blocked by an operator,,US,10796,Charter Communications Inc,2026-09-20,2027-06-20
 184.60.172.49,honeypot,7 requests to a decoy URL,,US,4181,TDS TELECOM,2026-10-11,2027-06-20
+184.64.178.212,honeypot,6 requests to a decoy URL,,CA,6327,Shaw Communications,2026-12-22,2027-06-20
 184.64.216.91,honeypot,5 requests to a decoy URL,,CA,6327,Shaw Communications,2026-10-13,2027-06-20
 184.65.118.249,honeypot,6 requests to a decoy URL,,CA,6327,Shaw Communications,2026-10-15,2027-06-20
 184.65.134.56,manual,blocked by an operator,,CA,6327,Shaw Communications,2026-09-16,2027-06-20
@@ -92159,6 +92217,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 185.15.38.189,honeypot,10 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-12,2027-06-20
 185.15.38.26,honeypot,8 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-11,2027-06-20
 185.15.38.3,honeypot,8 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-12,2027-06-20
+185.15.38.42,honeypot,6 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-12-22,2027-06-20
 185.15.38.47,honeypot,34 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-11,2027-06-20
 185.15.38.51,honeypot,6 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-15,2027-06-20
 185.15.38.59,honeypot,10 requests to a decoy URL,,UA,203451,K-telekom LLC,2026-10-13,2027-06-20
@@ -92512,23 +92571,23 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 185.190.38.181,honeypot,56 requests to a decoy URL,,XK,211468,KOSNET Telecommunications LLC,2026-10-11,2027-06-20
 185.190.38.239,honeypot,10 requests to a decoy URL,,XK,211468,KOSNET Telecommunications LLC,2026-10-14,2027-06-20
 185.191.171.1,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.10,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.10,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.11,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.12,datacenter_crawler,datacenter traffic without referer across 46 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.13,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.12,datacenter_crawler,datacenter traffic without referer across 47 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.13,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.14,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.15,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.16,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.17,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.18,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.17,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.18,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.19,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.2,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.3,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.4,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.5,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.2,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.3,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.4,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.5,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.6,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.7,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-185.191.171.8,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.7,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+185.191.171.8,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.171.9,datacenter_crawler,datacenter traffic without referer across 41 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 185.191.239.248,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,CH,264617,GRUPO PANAGLOBAL 15 S.A,2026-11-12,2027-03-22
 185.191.52.160,honeypot,12 requests to a decoy URL,,TJ,24722,LLC Babilon-T,2026-10-12,2027-06-20
@@ -94363,6 +94422,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 186.127.125.240,honeypot,17 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-11,2027-06-20
 186.127.174.78,honeypot,5 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-12-21,2027-06-19
 186.127.187.54,honeypot,5 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-02,2027-06-20
+186.127.200.215,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-12-22,2027-06-20
 186.127.222.29,honeypot,5 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-02,2027-06-20
 186.127.33.247,honeypot,5 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-11-06,2027-05-05
 186.127.54.204,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-13,2027-06-20
@@ -94576,6 +94636,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 186.148.124.208,honeypot,8 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-10-16,2027-06-20
 186.148.124.42,manual,blocked by an operator,,AR,52473,Cooperativa Telefonica de Abasto,2026-10-06,2027-06-20
 186.148.124.85,honeypot,6 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-10-12,2027-06-20
+186.148.124.91,honeypot,6 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-12-22,2027-06-20
 186.148.125.121,honeypot,8 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-10-13,2027-06-20
 186.148.125.128,honeypot,5 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-11-02,2027-06-20
 186.148.125.169,honeypot,14 requests to a decoy URL,,AR,52473,Cooperativa Telefonica de Abasto,2026-10-11,2027-06-20
@@ -96938,6 +96999,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 186.39.118.211,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-15,2027-06-20
 186.39.122.87,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-15,2027-05-14
 186.39.127.92,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-16,2027-05-15
+186.39.129.50,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-12-22,2027-06-20
 186.39.135.106,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-12,2027-06-20
 186.39.151.107,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-03,2027-05-02
 186.39.157.206,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-02,2027-05-01
@@ -97518,6 +97580,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 186.86.52.180,honeypot,10 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-10-13,2027-06-20
 186.86.52.206,honeypot,5 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-11-27,2027-06-20
 186.86.52.207,honeypot,6 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-10-13,2027-06-20
+186.86.52.211,honeypot,5 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-12-22,2027-06-20
 186.86.52.212,honeypot,6 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-10-15,2027-06-20
 186.86.52.30,honeypot,5 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-11-02,2027-06-20
 186.86.52.67,honeypot,7 requests to a decoy URL,,CO,10620,Telmex Colombia S.A.,2026-10-13,2027-06-20
@@ -97661,6 +97724,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 187.0.46.47,honeypot,9 requests to a decoy URL,,BR,270589,Marcio Henrique Malaquias Junior,2026-10-11,2027-06-20
 187.0.46.55,honeypot,12 requests to a decoy URL,,BR,270589,Marcio Henrique Malaquias Junior,2026-10-30,2027-06-20
 187.0.5.131,honeypot,16 requests to a decoy URL,,BR,28283,Adylnet Telecom,2026-10-11,2027-06-20
+187.0.80.83,honeypot,6 requests to a decoy URL,,BR,22689,SERCOMTEL S/A TELECOMUNICACOES,2026-12-22,2027-06-20
 187.1.179.32,honeypot,5 requests to a decoy URL,,BR,21574,Century Telecom Ltda,2026-10-30,2027-06-20
 187.1.34.163,honeypot,42 requests to a decoy URL,,BR,28246,REDE SIVNET TELECOMUNICACOES LTDA,2026-10-11,2027-06-20
 187.1.34.210,honeypot,6 requests to a decoy URL,,BR,28246,REDE SIVNET TELECOMUNICACOES LTDA,2026-10-15,2027-06-20
@@ -98193,6 +98257,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 187.125.207.81,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-10-13,2027-06-20
 187.125.208.230,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-10-30,2027-06-20
 187.125.208.80,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-10-16,2027-06-20
+187.125.209.220,honeypot,5 requests to a decoy URL,,BR,7738,V tal,2026-12-22,2027-06-20
 187.125.236.7,honeypot,8 requests to a decoy URL,,BR,7738,V tal,2026-10-15,2027-06-20
 187.125.26.104,honeypot,11 requests to a decoy URL,,BR,7738,V tal,2026-10-12,2027-06-20
 187.125.66.156,honeypot,8 requests to a decoy URL,,BR,7738,V tal,2026-10-15,2027-06-20
@@ -98322,6 +98387,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 187.15.140.202,honeypot,12 requests to a decoy URL,,CA,212238,Datacamp Limited,2026-11-02,2027-06-20
 187.15.142.46,honeypot,9 requests to a decoy URL,,CA,147049,PacketHub S.A.,2026-11-05,2027-06-20
 187.15.142.49,honeypot,9 requests to a decoy URL,,CA,147049,PacketHub S.A.,2026-11-02,2027-06-20
+187.15.143.88,honeypot,6 requests to a decoy URL,,CA,212238,Datacamp Limited,2026-12-22,2027-06-20
 187.15.145.35,honeypot,6 requests to a decoy URL,,US,136787,PacketHub S.A.,2026-11-08,2027-06-20
 187.15.153.154,honeypot,14 requests to a decoy URL,,CA,147049,PacketHub S.A.,2026-11-07,2027-06-20
 187.15.153.48,honeypot,6 requests to a decoy URL,,CA,147049,PacketHub S.A.,2026-10-12,2027-06-20
@@ -99708,6 +99774,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 187.45.129.227,manual,blocked by an operator,,BR,273368,E SIMAO BEZERRA TELECOMUNICACOES LTDA,2026-10-06,2027-06-20
 187.45.131.192,honeypot,5 requests to a decoy URL,,BR,28136,Projetos Avancados em Computacao,2026-10-11,2027-06-20
 187.45.152.252,honeypot,5 requests to a decoy URL,,BR,28370,GUIFAMI Informatica Ltda.,2026-10-12,2027-06-20
+187.45.153.162,honeypot,5 requests to a decoy URL,,BR,28370,GUIFAMI Informatica Ltda.,2026-12-22,2027-06-20
 187.45.153.240,honeypot,8 requests to a decoy URL,,BR,28370,GUIFAMI Informatica Ltda.,2026-10-15,2027-06-20
 187.45.153.51,honeypot,9 requests to a decoy URL,,BR,28370,GUIFAMI Informatica Ltda.,2026-10-13,2027-06-20
 187.45.37.56,honeypot,5 requests to a decoy URL,,BR,28133,Provedor Eloinet Ltda,2026-11-05,2027-06-20
@@ -103102,6 +103169,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 188.252.197.62,honeypot,6 requests to a decoy URL,,HR,15994,A1 Hrvatska d.o.o.,2026-10-14,2027-06-20
 188.252.199.190,honeypot,8 requests to a decoy URL,,HR,15994,A1 Hrvatska d.o.o.,2026-10-14,2027-06-20
 188.252.199.7,honeypot,5 requests to a decoy URL,,HR,15994,A1 Hrvatska d.o.o.,2026-10-30,2027-06-20
+188.252.199.87,honeypot,6 requests to a decoy URL,,HR,15994,A1 Hrvatska d.o.o.,2026-12-22,2027-06-20
 188.253.126.68,vulnerability_scan,10 distinct exploit paths requested,100,HK,38136,Akari Networks,2026-11-16,2028-06-22
 188.253.208.10,honeypot,9 requests to a decoy URL,,AZ,28787,Aztelekom LLC,2026-10-13,2027-06-20
 188.253.208.110,honeypot,16 requests to a decoy URL,,AZ,28787,Aztelekom LLC,2026-10-11,2027-06-20
@@ -103703,6 +103771,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.0.191.86,honeypot,6 requests to a decoy URL,,BR,26599,TELEFONICA BRASIL S.A,2026-10-30,2027-04-28
 189.0.206.24,honeypot,12 requests to a decoy URL,,BR,27699,TELEFONICA BRASIL S.A,2026-10-12,2027-06-20
 189.0.206.54,honeypot,8 requests to a decoy URL,,BR,27699,TELEFONICA BRASIL S.A,2026-10-12,2027-06-20
+189.0.42.67,honeypot,6 requests to a decoy URL,,BR,27699,TELEFONICA BRASIL S.A,2026-12-22,2027-06-20
 189.1.187.206,honeypot,17 requests to a decoy URL,,BR,28667,VERO S.A,2026-10-13,2027-06-20
 189.1.191.24,honeypot,37 requests to a decoy URL,,BR,28667,VERO S.A,2026-10-11,2027-06-20
 189.1.217.206,manual,blocked by an operator,,HK,136907,HUAWEI CLOUDS,2026-10-05,
@@ -105309,6 +105378,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.108.91.114,honeypot,6 requests to a decoy URL,,BR,10429,TELEFONICA BRASIL S.A,2026-11-02,2027-06-20
 189.11.121.2,honeypot,26 requests to a decoy URL,,BR,8167,V tal,2026-10-12,2027-06-20
 189.11.121.32,honeypot,6 requests to a decoy URL,,BR,8167,V tal,2026-11-03,2027-05-02
+189.11.121.53,honeypot,7 requests to a decoy URL,,BR,8167,V tal,2026-12-22,2027-06-20
 189.11.122.254,honeypot,6 requests to a decoy URL,,BR,8167,V tal,2026-10-31,2027-04-29
 189.11.161.150,honeypot,12 requests to a decoy URL,,BR,8167,V tal,2026-10-13,2027-06-20
 189.11.232.76,honeypot,6 requests to a decoy URL,,BR,8167,V tal,2026-10-31,2027-06-20
@@ -105639,10 +105709,12 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.144.106.213,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-11-11,2027-05-10
 189.144.109.248,honeypot,19 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
 189.144.112.159,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-11-11,2027-05-10
+189.144.139.8,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-12-22,2027-06-20
 189.144.188.85,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-10-14,2027-06-20
 189.144.199.129,honeypot,7 requests to a decoy URL,,MX,8151,UNINET,2026-11-02,2027-05-01
 189.144.231.180,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
 189.144.245.74,honeypot,12 requests to a decoy URL,,MX,8151,UNINET,2026-10-13,2027-06-20
+189.144.50.43,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-12-22,2027-06-20
 189.146.133.74,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-11-02,2027-06-20
 189.146.176.178,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-11-01,2027-04-30
 189.146.179.113,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
@@ -105826,6 +105898,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.165.12.97,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-10-31,2027-04-29
 189.165.136.107,honeypot,7 requests to a decoy URL,,MX,8151,UNINET,2026-10-31,2027-04-29
 189.165.179.219,honeypot,37 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
+189.165.21.233,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-12-22,2027-06-20
 189.167.216.226,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,MX,8151,UNINET,2026-12-18,2027-03-19
 189.168.108.169,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
 189.168.114.170,honeypot,35 requests to a decoy URL,,MX,8151,UNINET,2026-11-02,2027-06-20
@@ -106311,6 +106384,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.236.157.25,honeypot,29 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
 189.236.75.90,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-10-31,2027-04-29
 189.236.90.12,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-10-13,2027-06-20
+189.236.92.120,honeypot,6 requests to a decoy URL,,MX,8151,UNINET,2026-12-22,2027-06-20
 189.238.125.116,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-10-30,2027-04-28
 189.238.170.5,honeypot,23 requests to a decoy URL,,MX,8151,UNINET,2026-10-11,2027-06-20
 189.238.184.161,honeypot,5 requests to a decoy URL,,MX,8151,UNINET,2026-11-14,2027-06-20
@@ -107076,7 +107150,9 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 189.63.13.210,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-30,2027-06-20
 189.63.14.208,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-14,2027-06-20
 189.63.14.55,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-11-07,2027-06-20
+189.63.14.92,honeypot,5 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 189.63.160.140,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-15,2027-06-20
+189.63.160.64,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 189.63.160.90,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-15,2027-06-20
 189.63.161.125,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-13,2027-06-20
 189.63.161.179,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-14,2027-06-20
@@ -110157,6 +110233,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.115.116.83,honeypot,20 requests to a decoy URL,,AR,28038,SAN LUIS CTV S.A.,2026-10-14,2027-06-20
 190.115.118.130,honeypot,6 requests to a decoy URL,,AR,28038,SAN LUIS CTV S.A.,2026-10-12,2027-06-20
 190.115.119.85,honeypot,7 requests to a decoy URL,,AR,28038,SAN LUIS CTV S.A.,2026-10-14,2027-06-20
+190.115.152.90,honeypot,6 requests to a decoy URL,,HT,52260,Telecommunications de Haiti (Teleco),2026-12-22,2027-06-20
 190.115.160.12,honeypot,5 requests to a decoy URL,,HT,52260,Telecommunications de Haiti (Teleco),2026-10-11,2027-06-20
 190.115.160.45,honeypot,6 requests to a decoy URL,,HT,52260,Telecommunications de Haiti (Teleco),2026-10-14,2027-06-20
 190.115.193.245,honeypot,5 requests to a decoy URL,,BR,270843,NET3 WIFI SERVICOS E INTERNET LTDA,2026-11-07,2027-05-06
@@ -110547,6 +110624,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.142.155.223,honeypot,5 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-11-03,2027-06-20
 190.142.165.135,honeypot,5 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-11-09,2027-06-20
 190.142.171.37,honeypot,6 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-10-15,2027-06-20
+190.142.197.92,honeypot,6 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-12-22,2027-06-20
 190.142.2.232,honeypot,5 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-11-02,2027-06-20
 190.142.206.177,honeypot,7 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-11-03,2027-06-20
 190.142.21.109,honeypot,5 requests to a decoy URL,,VE,21826,Corporacion Telemic C.A.,2026-11-05,2027-06-20
@@ -110941,6 +111019,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.173.7.45,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-08,2027-05-07
 190.173.83.143,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-31,2027-04-29
 190.174.100.240,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-15,2027-06-20
+190.174.109.88,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-12-22,2027-06-20
 190.174.162.116,honeypot,5 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-11-09,2027-05-08
 190.174.180.23,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-13,2027-06-20
 190.174.239.15,honeypot,6 requests to a decoy URL,,AR,22927,Telefonica de Argentina,2026-10-13,2027-06-20
@@ -111200,6 +111279,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.20.82.36,honeypot,7 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-12,2027-06-20
 190.20.86.17,honeypot,6 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-10-30,2027-04-28
 190.20.89.69,honeypot,5 requests to a decoy URL,,CL,7418,TELEFONICA CHILE S.A.,2026-11-02,2027-06-20
+190.200.22.202,honeypot,5 requests to a decoy URL,,VE,8048,"CANTV Servicios, Venezuela",2026-12-22,2027-06-20
 190.200.57.118,honeypot,12 requests to a decoy URL,,VE,8048,"CANTV Servicios, Venezuela",2026-10-11,2027-06-20
 190.201.163.247,honeypot,27 requests to a decoy URL,,VE,8048,"CANTV Servicios, Venezuela",2026-10-11,2027-06-20
 190.201.52.7,honeypot,7 requests to a decoy URL,,VE,8048,"CANTV Servicios, Venezuela",2026-10-11,2027-06-20
@@ -111477,6 +111557,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.248.104.139,manual,blocked by an operator,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-09-29,
 190.248.166.127,honeypot,6 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-10-15,2027-06-20
 190.248.211.33,honeypot,8 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-10-13,2027-06-20
+190.248.229.166,honeypot,5 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-12-22,2027-06-20
 190.248.233.167,honeypot,6 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-11-03,2027-06-20
 190.248.243.61,honeypot,10 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-10-15,2027-06-20
 190.248.98.168,honeypot,17 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-10-12,2027-06-20
@@ -111740,6 +111821,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.5.58.120,honeypot,5 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-11-11,2027-06-20
 190.5.58.160,honeypot,6 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-10-14,2027-06-20
 190.5.58.193,honeypot,5 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-10-13,2027-06-20
+190.5.58.239,honeypot,8 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-12-22,2027-06-20
 190.5.59.228,honeypot,7 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-10-11,2027-06-20
 190.5.60.105,honeypot,6 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-11-13,2027-06-20
 190.5.60.161,honeypot,6 requests to a decoy URL,,CL,27901,Pacifico Cable SPA.,2026-10-15,2027-06-20
@@ -111821,6 +111903,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.55.131.55,honeypot,5 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-15,2027-06-20
 190.55.131.64,honeypot,14 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-12,2027-06-20
 190.55.131.71,honeypot,8 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-12,2027-06-20
+190.55.139.86,honeypot,5 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-12-22,2027-06-20
 190.55.146.100,honeypot,6 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-13,2027-06-20
 190.55.146.120,honeypot,14 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-11,2027-06-20
 190.55.155.36,honeypot,31 requests to a decoy URL,,AR,27747,Telecentro S.A.,2026-10-11,2027-06-20
@@ -112333,6 +112416,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 190.9.62.105,honeypot,6 requests to a decoy URL,,CL,28096,Sociedad de Telecomunicaciones Geonet Ltda.,2026-10-13,2027-06-20
 190.9.64.127,honeypot,10 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-10-15,2027-06-20
 190.9.64.192,honeypot,13 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-10-15,2027-06-20
+190.9.64.202,honeypot,6 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-12-22,2027-06-20
 190.9.64.37,honeypot,5 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-10-14,2027-06-20
 190.9.65.114,honeypot,5 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-11-15,2027-06-20
 190.9.65.189,honeypot,32 requests to a decoy URL,,BR,271586,MR Digital Servicos e Comunicacoes Ltda,2026-10-11,2027-06-20
@@ -112848,6 +112932,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 191.103.24.164,honeypot,5 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-10-14,2027-06-20
 191.103.26.149,honeypot,6 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-11-07,2027-05-06
 191.103.30.178,honeypot,8 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-11-08,2027-05-07
+191.103.37.96,honeypot,6 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-12-22,2027-06-20
 191.103.44.23,honeypot,5 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-10-31,2027-06-20
 191.103.44.64,honeypot,5 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-10-13,2027-06-20
 191.103.44.73,honeypot,5 requests to a decoy URL,,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-10-11,2027-06-20
@@ -117312,6 +117397,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 194.85.210.177,honeypot,13 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-10-30,2027-06-20
 194.85.210.186,honeypot,15 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-10-11,2027-06-20
 194.85.210.22,honeypot,6 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-10-12,2027-06-20
+194.85.210.243,honeypot,6 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-12-22,2027-06-20
 194.85.210.244,manual,blocked by an operator,,RU,51200,LLC Digital Dialogue-Nets,2026-10-06,2027-06-20
 194.85.210.246,honeypot,25 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-10-11,2027-06-20
 194.85.210.250,honeypot,5 requests to a decoy URL,,RU,51200,LLC Digital Dialogue-Nets,2026-10-15,2027-06-20
@@ -119303,6 +119389,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 196.189.25.88,honeypot,6 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-10-11,2027-06-20
 196.189.254.30,honeypot,6 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-11-03,2027-06-20
 196.189.254.57,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,ET,24757,Ethio Telecom,2026-12-18,2027-03-19
+196.189.27.155,honeypot,6 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-12-22,2027-06-20
 196.189.27.161,honeypot,5 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-10-14,2027-06-20
 196.189.27.191,honeypot,5 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-11-06,2027-06-20
 196.189.27.221,honeypot,16 requests to a decoy URL,,ET,24757,Ethio Telecom,2026-10-11,2027-06-20
@@ -119636,6 +119723,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 196.3.214.113,honeypot,16 requests to a decoy URL,,BB,35900,Digicel Barbados Ltd,2026-10-14,2027-06-20
 196.3.217.61,honeypot,38 requests to a decoy URL,,BB,35900,Digicel Barbados Ltd,2026-10-11,2027-06-20
 196.3.218.90,manual,blocked by an operator,,BB,35900,Digicel Barbados Ltd,2026-10-06,2027-06-20
+196.3.219.109,honeypot,5 requests to a decoy URL,,BB,35900,Digicel Barbados Ltd,2026-12-22,2027-06-20
 196.30.35.3,honeypot,5 requests to a decoy URL,,ZA,16637,MTN SA,2026-10-11,2027-06-20
 196.32.101.146,honeypot,14 requests to a decoy URL,,ZA,327984,The Ribeiro Group,2026-10-13,2027-06-20
 196.32.249.107,honeypot,5 requests to a decoy URL,,ZA,37049,SADV (Pty) Ltd,2026-10-13,2027-06-20
@@ -119880,6 +119968,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 196.77.19.189,honeypot,11 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-13,2027-06-20
 196.77.190.130,honeypot,17 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-15,2027-06-20
 196.77.2.57,honeypot,12 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-13,2027-06-20
+196.77.20.41,honeypot,6 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-12-22,2027-06-20
 196.77.210.22,honeypot,18 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-14,2027-06-20
 196.77.212.167,honeypot,8 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-12,2027-06-20
 196.77.234.115,honeypot,22 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-11,2027-06-20
@@ -121191,6 +121280,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 197.26.192.71,honeypot,6 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-10-15,2027-06-20
 197.26.198.239,honeypot,13 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-10-11,2027-06-20
 197.26.229.138,honeypot,6 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-11-05,2027-06-20
+197.26.233.54,honeypot,6 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-12-22,2027-06-20
 197.26.245.186,honeypot,6 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-11-11,2027-06-20
 197.26.248.225,honeypot,6 requests to a decoy URL,,TN,37492,Orange Tunisie,2026-10-14,2027-06-20
 197.26.34.17,honeypot,10 requests to a decoy URL,,TN,37671,3S INF,2026-10-12,2027-06-20
@@ -121278,6 +121368,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 197.7.112.16,honeypot,26 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-10-11,2027-06-20
 197.7.12.146,honeypot,16 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-10-12,2027-06-20
 197.7.129.52,honeypot,6 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-10-13,2027-06-20
+197.7.143.131,honeypot,5 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-12-22,2027-06-20
 197.7.154.103,honeypot,14 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-10-11,2027-06-20
 197.7.181.76,honeypot,6 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-11-03,2027-06-20
 197.7.199.239,honeypot,5 requests to a decoy URL,,TN,327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom),2026-11-08,2027-06-20
@@ -122755,7 +122846,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 198.44.122.21,honeypot,9 requests to a decoy URL,,US,36352,HostPapa,2026-12-15,2027-06-20
 198.44.122.221,honeypot,16 requests to a decoy URL,,US,36352,HostPapa,2026-12-11,2027-06-20
 198.44.122.225,honeypot,8 requests to a decoy URL,,US,36352,HostPapa,2026-12-21,2027-06-19
-198.44.122.243,honeypot,13 requests to a decoy URL,,US,36352,HostPapa,2026-12-20,2027-06-18
+198.44.122.243,honeypot,13 requests to a decoy URL,,US,36352,HostPapa,2026-12-20,2027-06-20
 198.44.122.245,honeypot,17 requests to a decoy URL,,US,36352,HostPapa,2026-12-17,2027-06-20
 198.44.122.248,honeypot,25 requests to a decoy URL,,US,36352,HostPapa,2026-12-15,2027-06-20
 198.44.122.253,honeypot,18 requests to a decoy URL,,US,36352,HostPapa,2026-12-10,2027-06-20
@@ -123154,6 +123245,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 2.50.89.9,honeypot,5 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-11-14,2027-06-20
 2.50.97.107,honeypot,5 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-10-11,2027-06-20
 2.50.99.71,honeypot,6 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-10-15,2027-06-20
+2.51.10.91,honeypot,6 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-12-22,2027-06-20
 2.51.127.187,honeypot,5 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-10-31,2027-06-20
 2.51.137.125,honeypot,5 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-10-30,2027-04-28
 2.51.140.114,honeypot,5 requests to a decoy URL,,AE,5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,2026-10-30,2027-06-20
@@ -123704,6 +123796,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 200.0.52.85,honeypot,8 requests to a decoy URL,,BR,262434,WIIP TELECOM SERVICOS DE INTERNET LTDA,2026-10-13,2027-06-20
 200.1.129.24,honeypot,5 requests to a decoy URL,,BR,271715,AGP TELECOM LTDA,2026-11-03,2027-06-20
 200.1.219.48,honeypot,8 requests to a decoy URL,,BR,263258,INTERLIG TELECOM,2026-10-13,2027-06-20
+200.1.223.171,honeypot,6 requests to a decoy URL,,BR,263258,INTERLIG TELECOM,2026-12-22,2027-06-20
 200.1.223.69,honeypot,6 requests to a decoy URL,,BR,263258,INTERLIG TELECOM,2026-12-22,2027-06-20
 200.10.236.43,honeypot,10 requests to a decoy URL,,BR,271749,ARKATEL SERVICOS EM TELECOMUNICACOES EIRELI,2026-10-13,2027-06-20
 200.10.28.231,honeypot,6 requests to a decoy URL,,CO,270075,SUPER REDES S.A.S,2026-10-12,2027-06-20
@@ -123990,6 +124083,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 200.121.203.63,honeypot,46 requests to a decoy URL,,PE,6147,INTEGRATEL PERU S.A.A.,2026-10-11,2027-06-20
 200.121.203.76,honeypot,6 requests to a decoy URL,,PE,6147,INTEGRATEL PERU S.A.A.,2026-11-01,2027-06-20
 200.121.203.89,honeypot,6 requests to a decoy URL,,PE,6147,INTEGRATEL PERU S.A.A.,2026-11-13,2027-06-20
+200.121.220.13,honeypot,6 requests to a decoy URL,,PE,6147,INTEGRATEL PERU S.A.A.,2026-12-22,2027-06-20
 200.122.209.12,honeypot,8 requests to a decoy URL,,CO,13489,UNE EPM TELECOMUNICACIONES S.A.,2026-10-12,2027-06-20
 200.122.68.121,honeypot,6 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-13,2027-06-20
 200.122.9.148,honeypot,10 requests to a decoy URL,,AR,7303,Telecom Argentina S.A.,2026-10-13,2027-06-20
@@ -124590,6 +124684,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 200.199.44.112,manual,blocked by an operator,,BR,7738,V tal,2026-10-05,
 200.199.49.230,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-10-12,2027-06-20
 200.199.52.94,honeypot,8 requests to a decoy URL,,BR,7738,V tal,2026-10-12,2027-06-20
+200.199.95.66,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-12-22,2027-06-20
 200.199.96.77,honeypot,6 requests to a decoy URL,,BR,7738,V tal,2026-10-13,2027-06-20
 200.2.120.118,honeypot,10 requests to a decoy URL,,AR,27792,Wiltel Comunicaciones SA,2026-10-13,2027-06-20
 200.2.120.237,honeypot,6 requests to a decoy URL,,AR,27792,Wiltel Comunicaciones SA,2026-10-13,2027-06-20
@@ -125411,6 +125506,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 200.86.64.11,honeypot,8 requests to a decoy URL,,CL,22047,VTR BANDA ANCHA S.A.,2026-10-12,2027-06-20
 200.86.66.146,honeypot,12 requests to a decoy URL,,CL,22047,VTR BANDA ANCHA S.A.,2026-10-11,2027-06-20
 200.86.70.52,honeypot,6 requests to a decoy URL,,CL,22047,VTR BANDA ANCHA S.A.,2026-10-13,2027-06-20
+200.86.76.77,honeypot,6 requests to a decoy URL,,CL,22047,VTR BANDA ANCHA S.A.,2026-12-22,2027-06-20
 200.87.153.47,honeypot,5 requests to a decoy URL,,BO,6568,EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA,2026-10-11,2027-06-20
 200.87.208.135,honeypot,6 requests to a decoy URL,,BO,6568,EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA,2026-11-02,2027-06-20
 200.87.87.176,honeypot,6 requests to a decoy URL,,BO,6568,EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA,2026-12-06,2027-06-20
@@ -127082,6 +127178,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 201.216.93.220,honeypot,10 requests to a decoy URL,,BR,270565,Tecnonet Servicos Provedor De Internet Ltda,2026-10-16,2027-06-20
 201.217.158.114,honeypot,5 requests to a decoy URL,,UY,6057,Administracion Nacional de Telecomunicaciones,2026-11-02,2027-06-20
 201.217.227.107,honeypot,6 requests to a decoy URL,,AR,28015,MERCO COMUNICACIONES,2026-11-01,2027-06-20
+201.217.232.147,honeypot,6 requests to a decoy URL,,AR,28015,MERCO COMUNICACIONES,2026-12-22,2027-06-20
 201.217.233.183,honeypot,6 requests to a decoy URL,,AR,28015,MERCO COMUNICACIONES,2026-10-30,2027-06-20
 201.217.233.48,honeypot,6 requests to a decoy URL,,AR,28015,MERCO COMUNICACIONES,2026-11-03,2027-06-20
 201.217.69.116,honeypot,12 requests to a decoy URL,,EC,14522,SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC),2026-10-11,2027-06-20
@@ -127957,6 +128054,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 201.75.183.240,honeypot,10 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-12,2027-06-20
 201.75.183.7,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-13,2027-06-20
 201.75.188.143,honeypot,14 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-15,2027-06-20
+201.75.188.161,honeypot,6 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-12-22,2027-06-20
 201.75.188.218,manual,blocked by an operator,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-05,
 201.75.228.190,honeypot,21 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
 201.75.81.139,honeypot,15 requests to a decoy URL,,BR,28573,Claro NXT Telecomunicacoes Ltda,2026-10-11,2027-06-20
@@ -128482,6 +128580,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 202.91.42.39,honeypot,6 requests to a decoy URL,,BD,136224,City Online Ltd.,2026-11-08,2027-06-20
 202.91.43.0,honeypot,10 requests to a decoy URL,,BD,136224,City Online Ltd.,2026-10-12,2027-06-20
 202.93.244.94,honeypot,6 requests to a decoy URL,,ID,38778,PT. Dutakom Wibawa Putra,2026-11-08,2027-06-20
+202.94.164.228,honeypot,5 requests to a decoy URL,,BD,58717,Summit Communications Ltd,2026-12-22,2027-06-20
 203.101.177.37,honeypot,7 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-14,2027-06-20
 203.101.186.115,honeypot,5 requests to a decoy URL,,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-10-16,2027-06-20
 203.101.186.126,behavior,"behavioural score 100.0: country_suspicious, high_host_path_entropy",100,PK,9541,Cyber Internet Services (Pvt) Ltd.,2026-12-19,2027-06-20
@@ -128584,6 +128683,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 203.186.234.163,manual,blocked by an operator,,HK,9269,Hong Kong Broadband Network Ltd.,2026-10-05,
 203.190.10.60,honeypot,8 requests to a decoy URL,,BD,58768,Daffodil Online Ltd.,2026-10-13,2027-06-20
 203.190.13.173,manual,blocked by an operator,,BD,58768,Daffodil Online Ltd.,2026-09-29,
+203.190.14.133,honeypot,6 requests to a decoy URL,,BD,58768,Daffodil Online Ltd.,2026-12-22,2027-06-20
 203.192.238.129,honeypot,6 requests to a decoy URL,,IN,17665,ONEOTT INTERTAINMENT LIMITED,2026-10-30,2027-04-28
 203.20.109.14,honeypot,8 requests to a decoy URL,,BD,151781,Rabbit Internet,2026-10-11,2027-06-20
 203.20.109.19,honeypot,8 requests to a decoy URL,,BD,151781,Rabbit Internet,2026-10-13,2027-06-20
@@ -137030,6 +137130,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 209.40.213.212,honeypot,110 requests to a decoy URL,,US,203020,HostRoyale Technologies Pvt Ltd,2026-11-24,2027-06-20
 209.40.215.27,honeypot,92 requests to a decoy URL,,US,203020,HostRoyale Technologies Pvt Ltd,2026-11-20,2027-05-19
 209.40.215.60,honeypot,41 requests to a decoy URL,,US,203020,HostRoyale Technologies Pvt Ltd,2026-11-09,2027-06-20
+209.45.15.228,honeypot,8 requests to a decoy URL,,PE,273110,NETWIN S.A.C,2026-12-22,2027-06-20
 209.45.48.129,honeypot,6 requests to a decoy URL,,PE,27843,ON EMPRESAS S.A.C.,2026-11-15,2027-05-14
 209.45.53.126,honeypot,23 requests to a decoy URL,,PE,27843,ON EMPRESAS S.A.C.,2026-10-11,2027-06-20
 209.46.1.47,honeypot,5 requests to a decoy URL,,US,136787,PacketHub S.A.,2026-12-02,2027-06-20
@@ -138326,6 +138427,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 212.74.223.151,honeypot,8 requests to a decoy URL,,RU,21365,MTS PJSC,2026-10-12,2027-06-20
 212.75.141.33,behavior,"behavioural score 95.0: country_suspicious, crawling_pattern",95,RU,16285,Joint Stock Company TransTeleCom,2026-10-11,2027-06-20
 212.75.207.164,honeypot,8 requests to a decoy URL,,RU,39927,E-Light-Telecom Ltd.,2026-11-09,2027-05-08
+212.79.106.249,honeypot,6 requests to a decoy URL,,CZ,8251,"FreeTel, s.r.o.",2026-12-22,2027-06-20
 212.8.243.127,honeypot,14 requests to a decoy URL,,NL,49981,WorldStream B.V.,2026-10-14,2027-06-20
 212.85.180.138,honeypot,5 requests to a decoy URL,,SI,3212,Telemach Slovenija d.o.o.,2026-10-13,2027-06-20
 212.85.226.2,manual,blocked by an operator,,TR,29399,Ramtek Telekomunikasyon Hizmetleri Sanayi Ve Ticaret Limited Sirketi,2026-10-05,
@@ -148119,6 +148221,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 27.34.68.170,honeypot,6 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-11-06,2027-06-20
 27.34.68.185,honeypot,6 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-10-12,2027-06-20
 27.34.68.21,honeypot,5 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-10-31,2027-06-20
+27.34.68.28,honeypot,6 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-12-22,2027-06-20
 27.34.68.29,honeypot,6 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-11-21,2027-06-20
 27.34.69.28,honeypot,14 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-10-12,2027-06-20
 27.34.69.38,honeypot,5 requests to a decoy URL,,NP,17501,WorldLink Communications Pvt Ltd,2026-11-03,2027-06-20
@@ -150488,6 +150591,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 31.171.245.130,behavior,"behavioural score 95.5: hosting_datacenter, high_host_path_entropy",95.5,CH,50837,Cloudsigma Ag,2026-11-18,2027-02-16
 31.171.245.133,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,Cloudsigma Ag,2026-11-25,2027-02-23
 31.171.245.14,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,Cloudsigma Ag,2026-11-07,2027-03-22
+31.171.245.148,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,Cloudsigma Ag,2026-12-22,2027-03-22
 31.171.245.150,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,Cloudsigma Ag,2026-10-17,2027-01-15
 31.171.245.16,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,Cloudsigma Ag,2026-11-06,2027-02-04
 31.171.245.166,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,CH,50837,CLOUDSIGMA AG,2026-09-08,2027-03-22
@@ -158656,6 +158760,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 37.114.149.232,honeypot,44 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-11,2027-06-20
 37.114.149.242,honeypot,10 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-11,2027-06-20
 37.114.149.3,honeypot,8 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-11,2027-06-20
+37.114.149.45,honeypot,6 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-12-22,2027-06-20
 37.114.149.50,honeypot,16 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-13,2027-06-20
 37.114.149.66,honeypot,14 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-13,2027-06-20
 37.114.149.73,honeypot,17 requests to a decoy URL,,AZ,39232,Uninet LLC,2026-10-11,2027-06-20
@@ -159102,6 +159207,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 37.230.230.44,honeypot,8 requests to a decoy URL,,RU,206385,Ooo spetstelecom-yug,2026-10-13,2027-06-20
 37.230.230.95,honeypot,18 requests to a decoy URL,,RU,206385,Ooo spetstelecom-yug,2026-10-14,2027-06-20
 37.230.247.201,honeypot,45 requests to a decoy URL,,RU,42938,LLC Gudauta-net,2026-10-11,2027-06-20
+37.230.57.60,honeypot,6 requests to a decoy URL,,PY,270052,STARTELECOM S.A.,2026-12-22,2027-06-20
 37.231.0.28,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-12-18,2027-03-22
 37.231.103.8,honeypot,34 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-11,2027-06-20
 37.231.109.229,honeypot,6 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-30,2027-04-28
@@ -159374,6 +159480,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 37.40.90.41,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-12-19,2027-03-22
 37.40.90.59,honeypot,5 requests to a decoy URL,,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-11-11,2027-06-20
 37.40.90.64,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-12-18,2027-03-22
+37.40.90.93,honeypot,6 requests to a decoy URL,,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-12-22,2027-06-20
 37.40.91.30,honeypot,7 requests to a decoy URL,,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-10-14,2027-06-20
 37.40.91.83,honeypot,35 requests to a decoy URL,,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-10-11,2027-06-20
 37.41.108.53,honeypot,5 requests to a decoy URL,,OM,28885,Oman Telecommunications Company (S.A.O.G),2026-10-30,2027-04-28
@@ -160397,6 +160504,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 38.19.69.204,honeypot,6 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-11-07,2027-06-20
 38.19.69.24,honeypot,6 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-10-31,2027-06-20
 38.19.69.55,honeypot,30 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-10-11,2027-06-20
+38.19.70.14,honeypot,6 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-12-22,2027-06-20
 38.19.70.195,honeypot,6 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-10-30,2027-06-20
 38.19.70.34,honeypot,6 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-10-30,2027-06-20
 38.19.70.98,honeypot,36 requests to a decoy URL,,EC,22724,PUNTONET S.A.,2026-10-15,2027-06-20
@@ -160562,6 +160670,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 38.210.115.4,honeypot,12 requests to a decoy URL,,BR,270520,T. T. A. SOLUCOES EM TECNOLOGIA E COMUNICACAO LTDA,2026-10-12,2027-06-20
 38.210.125.152,honeypot,10 requests to a decoy URL,,BR,273692,ULTRA INTERNET LTDA,2026-10-13,2027-06-20
 38.210.125.51,honeypot,22 requests to a decoy URL,,BR,273692,ULTRA INTERNET LTDA,2026-10-11,2027-06-20
+38.210.125.58,honeypot,5 requests to a decoy URL,,BR,273692,ULTRA INTERNET LTDA,2026-12-22,2027-06-20
 38.210.125.86,honeypot,11 requests to a decoy URL,,BR,273692,ULTRA INTERNET LTDA,2026-10-15,2027-06-20
 38.210.127.185,honeypot,6 requests to a decoy URL,,AR,274071,JORGE RAFAEL ALVAREZ,2026-11-07,2027-06-20
 38.210.129.251,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,AR,28048,Internet Para Todos - Gobierno de La Rioja,2026-12-18,2027-03-22
@@ -166484,6 +166593,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 41.243.4.190,honeypot,6 requests to a decoy URL,,CD,37020,CELTEL DRC,2026-10-11,2027-06-20
 41.243.60.148,honeypot,10 requests to a decoy URL,,CD,37020,CELTEL DRC,2026-10-11,2027-06-20
 41.243.73.73,honeypot,5 requests to a decoy URL,,CD,37020,CELTEL DRC,2026-11-02,2027-05-01
+41.243.76.27,honeypot,6 requests to a decoy URL,,CD,37020,CELTEL DRC,2026-12-22,2027-06-20
 41.248.0.123,honeypot,6 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-31,2027-06-20
 41.248.0.144,honeypot,8 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-13,2027-06-20
 41.248.101.5,honeypot,5 requests to a decoy URL,,MA,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,2026-10-31,2027-04-29
@@ -166968,6 +167078,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 41.92.110.68,honeypot,5 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-10-31,2027-06-20
 41.92.111.240,honeypot,8 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-10-30,2027-06-20
 41.92.111.31,honeypot,5 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-11-13,2027-06-20
+41.92.112.166,honeypot,6 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-12-22,2027-06-20
 41.92.113.164,honeypot,5 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-10-30,2027-06-20
 41.92.117.11,honeypot,6 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-11-08,2027-06-20
 41.92.118.115,honeypot,6 requests to a decoy URL,,MA,36925,MEDITELECOM,2026-11-15,2027-06-20
@@ -169848,6 +169959,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.164.85.44,honeypot,8 requests to a decoy URL,,BR,268609,W2A TELECOM,2026-10-13,2027-06-20
 45.164.85.74,honeypot,22 requests to a decoy URL,,BR,268609,W2A TELECOM,2026-10-14,2027-06-20
 45.164.96.238,honeypot,6 requests to a decoy URL,,BR,268611,WJ NET,2026-10-12,2027-06-20
+45.164.99.50,honeypot,5 requests to a decoy URL,,BR,268611,WJ NET,2026-12-22,2027-06-20
 45.165.110.26,honeypot,8 requests to a decoy URL,,BR,268686,DSP Redes e Informatica LTDA,2026-10-16,2027-06-20
 45.165.118.192,honeypot,5 requests to a decoy URL,,BR,269098,AbsamHost Internet Data Center,2026-11-03,2027-06-20
 45.165.118.195,honeypot,20 requests to a decoy URL,,BR,269098,AbsamHost Internet Data Center,2026-11-08,2027-06-20
@@ -170357,6 +170469,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.170.239.178,manual,blocked by an operator,,BR,268182,JNET TELECOM EIRELI,2026-10-05,
 45.170.239.197,honeypot,6 requests to a decoy URL,,BR,268182,JNET TELECOM EIRELI,2026-11-14,2027-06-20
 45.170.239.234,manual,blocked by an operator,,BR,268182,JNET TELECOM EIRELI,2026-10-06,2027-06-20
+45.170.239.237,honeypot,6 requests to a decoy URL,,BR,268182,JNET TELECOM EIRELI,2026-12-22,2027-06-20
 45.170.32.78,honeypot,10 requests to a decoy URL,,HN,267761,Onda Network S de R.L,2026-10-13,2027-06-20
 45.170.38.72,honeypot,8 requests to a decoy URL,,BR,271329,M F A PROVEDOR DE INTERNET ISP TUTOIA LTDA,2026-10-13,2027-06-20
 45.170.38.89,honeypot,6 requests to a decoy URL,,BR,271329,M F A PROVEDOR DE INTERNET ISP TUTOIA LTDA,2026-11-02,2027-06-20
@@ -171505,6 +171618,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.185.155.142,honeypot,7 requests to a decoy URL,,BR,269386,DIULIANE GOES CORREA COBRANCAS,2026-10-12,2027-06-20
 45.185.155.47,honeypot,6 requests to a decoy URL,,BR,269386,DIULIANE GOES CORREA COBRANCAS,2026-10-13,2027-06-20
 45.185.156.215,honeypot,5 requests to a decoy URL,,BR,264221,ONLINE NORTE TELECOM LTDA,2026-11-11,2027-06-20
+45.185.158.204,honeypot,5 requests to a decoy URL,,BR,264221,ONLINE NORTE TELECOM LTDA,2026-12-22,2027-06-20
 45.185.160.135,honeypot,8 requests to a decoy URL,,EC,52468,UFINET PANAMA S.A.,2026-10-13,2027-06-20
 45.185.163.78,honeypot,6 requests to a decoy URL,,EC,52468,UFINET PANAMA S.A.,2026-10-12,2027-06-20
 45.185.168.156,honeypot,36 requests to a decoy URL,,BR,269387,COLLIS TELECOMUNICACOES LTDA,2026-10-11,2027-06-20
@@ -171690,6 +171804,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.187.11.220,honeypot,5 requests to a decoy URL,,BR,269460,NEW NET LG SOLUCOES TELECOMUNICACOES E INFORMATICA,2026-10-12,2027-06-20
 45.187.110.186,honeypot,16 requests to a decoy URL,,BR,269463,INTER-K Internet Service,2026-10-15,2027-06-20
 45.187.111.186,honeypot,6 requests to a decoy URL,,BR,269463,INTER-K Internet Service,2026-10-12,2027-06-20
+45.187.120.109,honeypot,5 requests to a decoy URL,,BR,268546,RIOTELE-REAL INTERNET OPTICA TELECOMUNICACOES,2026-12-22,2027-06-20
 45.187.120.64,honeypot,5 requests to a decoy URL,,BR,268546,RIOTELE-REAL INTERNET OPTICA TELECOMUNICACOES,2026-11-08,2027-06-20
 45.187.120.67,honeypot,8 requests to a decoy URL,,BR,268546,RIOTELE-REAL INTERNET OPTICA TELECOMUNICACOES,2026-10-13,2027-06-20
 45.187.120.86,honeypot,38 requests to a decoy URL,,BR,268546,RIOTELE-REAL INTERNET OPTICA TELECOMUNICACOES,2026-10-11,2027-06-20
@@ -171998,6 +172113,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.190.70.74,honeypot,9 requests to a decoy URL,,BR,269640,NETCITY TELECOM LTDA,2026-10-12,2027-06-20
 45.190.70.89,honeypot,6 requests to a decoy URL,,BR,269640,NETCITY TELECOM LTDA,2026-10-31,2027-06-20
 45.190.70.93,honeypot,7 requests to a decoy URL,,BR,269640,NETCITY TELECOM LTDA,2026-10-13,2027-06-20
+45.190.85.96,honeypot,6 requests to a decoy URL,,VE,269891,"TELECOM.CORPORATIVAS TELECORP,C.A",2026-12-22,2027-06-20
 45.190.94.127,honeypot,6 requests to a decoy URL,,PY,269878,HINET E.A.S. UNIPERSONAL,2026-10-12,2027-06-20
 45.191.100.160,honeypot,8 requests to a decoy URL,,CL,269877,SERVICIO DE TELECOMUNICACIONES 7NET LIMITADA,2026-10-13,2027-06-20
 45.191.100.176,honeypot,8 requests to a decoy URL,,CL,269877,SERVICIO DE TELECOMUNICACIONES 7NET LIMITADA,2026-10-13,2027-06-20
@@ -172693,6 +172809,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.229.120.61,manual,blocked by an operator,,BR,267114,LINK NET BANDA LARGA EIRELI - ME,2026-10-05,
 45.229.120.81,honeypot,6 requests to a decoy URL,,BR,267114,LINK NET BANDA LARGA EIRELI - ME,2026-11-05,2027-05-04
 45.229.124.98,honeypot,19 requests to a decoy URL,,BR,61937,Oquei Telecom Ltda,2026-10-16,2027-06-20
+45.229.126.136,honeypot,6 requests to a decoy URL,,BR,61937,Oquei Telecom Ltda,2026-12-22,2027-06-20
 45.229.145.144,honeypot,5 requests to a decoy URL,,BR,267155,VOE INTERNET,2026-11-08,2027-06-20
 45.229.147.247,honeypot,5 requests to a decoy URL,,BR,267155,VOE INTERNET,2026-11-09,2027-06-20
 45.229.147.248,honeypot,10 requests to a decoy URL,,BR,267155,VOE INTERNET,2026-10-13,2027-06-20
@@ -172731,6 +172848,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 45.229.222.138,honeypot,10 requests to a decoy URL,,BR,263966,WORLD WIFI TELECOMUNICACOES LTDA - ME,2026-10-12,2027-06-20
 45.229.223.197,honeypot,8 requests to a decoy URL,,BR,263966,WORLD WIFI TELECOMUNICACOES LTDA - ME,2026-10-12,2027-06-20
 45.229.232.143,honeypot,10 requests to a decoy URL,,BR,267136,redenet provedor ltda me,2026-10-12,2027-06-20
+45.229.248.186,honeypot,6 requests to a decoy URL,,AR,274222,OMX Group S.A,2026-12-22,2027-06-20
 45.229.248.60,honeypot,5 requests to a decoy URL,,AR,274222,OMX Group S.A,2026-10-15,2027-06-20
 45.229.27.249,honeypot,15 requests to a decoy URL,,BR,267096,HELLO WEB TELECOMUNICACOES E SERVICOS LTDA EPP,2026-10-15,2027-06-20
 45.229.30.211,honeypot,12 requests to a decoy URL,,AR,270089,FIBRAS OPTICAS DE MAR DEL PLATA S.A.,2026-10-12,2027-06-20
@@ -185111,6 +185229,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 52.30.30.140,behavior,"behavioural score 100.0: hosting_datacenter, high_burst_percentage",100,IE,16509,"Amazon.com, Inc.",2026-12-18,2027-03-22
 52.30.43.86,datacenter_crawler,datacenter traffic without referer across 44 sites,100,IE,16509,"Amazon.com, Inc.",2026-12-03,2027-03-03
 52.30.50.22,datacenter_crawler,datacenter traffic without referer across 44 sites,100,IE,16509,"Amazon.com, Inc.",2026-11-17,2027-02-15
+52.30.7.56,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,IE,16509,"Amazon.com, Inc.",2026-12-22,2027-03-22
 52.30.85.185,datacenter_crawler,datacenter traffic without referer across 43 sites,100,IE,16509,"Amazon.com, Inc.",2026-12-01,2027-03-22
 52.30.96.59,user_agent_rotation,150 distinct User-Agents from the same address; datacenter traffic without referer across 52 sites,100,IE,16509,"Amazon.com, Inc.",2026-09-29,2026-12-28
 52.30.99.98,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,IE,16509,"Amazon.com, Inc.",2026-11-02,2027-03-22
@@ -185667,6 +185786,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 54.154.195.111,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,IE,16509,"Amazon.com, Inc.",2026-09-11,2027-03-12
 54.154.198.70,datacenter_crawler,datacenter traffic without referer across 43 sites,100,IE,16509,"Amazon.com, Inc.",2026-09-24,2027-03-22
 54.154.211.162,datacenter_crawler,datacenter traffic without referer across 44 sites,100,IE,16509,"Amazon.com, Inc.",2026-11-16,2027-03-22
+54.154.218.103,datacenter_crawler,datacenter traffic without referer across 22 sites,100,IE,16509,"Amazon.com, Inc.",2026-12-22,2027-03-22
 54.154.218.36,datacenter_crawler,datacenter traffic without referer across 44 sites,100,IE,16509,"Amazon.com, Inc.",2026-12-08,2027-03-22
 54.154.219.83,datacenter_crawler,datacenter traffic without referer across 44 sites,100,IE,16509,"Amazon.com, Inc.",2026-12-02,2027-03-22
 54.154.221.24,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,IE,16509,"Amazon.com, Inc.",2026-10-11,2027-01-09
@@ -189448,6 +189568,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 64.118.140.49,manual,blocked by an operator,,SG,138997,Eons Data Communications Limited,2026-10-05,
 64.118.236.191,honeypot,5 requests to a decoy URL,,CA,7794,Execulink Telecom Inc.,2026-10-15,2027-06-20
 64.119.27.8,honeypot,5 requests to a decoy URL,,MN,17882,UNIVISION LLC,2026-10-13,2027-06-20
+64.131.14.12,honeypot,6 requests to a decoy URL,,US,30600,Metronet,2026-12-22,2027-06-20
 64.137.146.132,datacenter_crawler,datacenter traffic without referer across 48 sites,100,CA,21949,Beanfield Technologies Inc.,2026-10-23,2027-03-22
 64.137.195.3,honeypot,6 requests to a decoy URL,,SA,39891,Saudi Telecom Company JSC,2026-11-14,2027-06-20
 64.137.196.47,honeypot,5 requests to a decoy URL,,SA,39891,Saudi Telecom Company JSC,2026-10-13,2027-06-20
@@ -195595,6 +195716,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 68.237.124.235,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-12-08,2027-06-20
 68.237.13.140,manual,blocked by an operator,,US,701,Verizon Business,2026-09-20,2027-06-20
 68.237.54.217,honeypot,5 requests to a decoy URL,,US,701,Verizon Business,2026-10-12,2027-06-20
+68.238.177.68,honeypot,6 requests to a decoy URL,,US,701,Verizon Business,2026-12-22,2027-06-20
 68.249.8.27,honeypot,5 requests to a decoy URL,,US,7018,"AT&T Enterprises, LLC",2026-10-13,2027-06-20
 68.252.239.158,honeypot,8 requests to a decoy URL,,US,7018,"AT&T Enterprises, LLC",2026-11-02,2027-06-20
 68.255.201.33,honeypot,5 requests to a decoy URL,,US,7018,"AT&T Enterprises, LLC",2026-10-12,2027-06-20
@@ -195612,6 +195734,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 68.43.239.99,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-11-06,2027-06-20
 68.47.228.255,manual,blocked by an operator,,US,7922,"Comcast Cable Communications, LLC",2026-09-20,2027-06-20
 68.49.15.4,honeypot,9 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-11,2027-06-20
+68.5.28.84,honeypot,5 requests to a decoy URL,,US,22773,Cox Communications Inc.,2026-12-22,2027-06-20
 68.50.228.38,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-13,2027-06-20
 68.51.219.131,manual,blocked by an operator,,US,7922,"Comcast Cable Communications, LLC",2026-09-20,2027-06-20
 68.54.252.107,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-11-02,2027-06-20
@@ -196605,6 +196728,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 72.251.128.107,honeypot,5 requests to a decoy URL,,US,398446,"Cooperative Connection, LLC",2026-11-02,2027-06-20
 72.251.221.12,honeypot,28 requests to a decoy URL,,US,208172,Proton AG,2026-10-11,2027-06-20
 72.251.221.26,honeypot,5 requests to a decoy URL,,US,208172,Proton AG,2026-11-19,2027-06-20
+72.251.221.7,honeypot,6 requests to a decoy URL,,US,208172,Proton AG,2026-12-22,2027-06-20
 72.252.183.127,honeypot,34 requests to a decoy URL,,JM,30689,FLOW,2026-10-11,2027-06-20
 72.252.216.2,behavior,"behavioural score 100.0: high_host_path_entropy, crawling_pattern",100,JM,30689,FLOW,2026-12-18,2027-03-22
 72.252.26.129,honeypot,6 requests to a decoy URL,,JM,30689,FLOW,2026-10-12,2027-06-20
@@ -209689,6 +209813,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 75.135.210.79,honeypot,6 requests to a decoy URL,,US,20115,Charter Communications LLC,2026-10-31,2027-06-20
 75.136.91.121,honeypot,6 requests to a decoy URL,,US,20115,Charter Communications LLC,2026-10-30,2027-06-20
 75.137.207.59,honeypot,6 requests to a decoy URL,,US,20115,Charter Communications LLC,2026-10-11,2027-06-20
+75.143.17.153,honeypot,6 requests to a decoy URL,,US,20115,Charter Communications LLC,2026-12-22,2027-06-20
 75.152.25.155,honeypot,21 requests to a decoy URL,,CA,852,TELUS Communications Inc.,2026-11-05,2027-06-20
 75.154.116.200,honeypot,14 requests to a decoy URL,,CA,852,TELUS Communications Inc.,2026-11-02,2027-06-20
 75.154.116.55,honeypot,5 requests to a decoy URL,,CA,852,TELUS Communications Inc.,2026-10-14,2027-06-20
@@ -209755,15 +209880,18 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 76.135.228.180,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-31,2027-06-20
 76.137.195.61,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-12,2027-06-20
 76.137.22.166,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-11,2027-06-20
+76.139.164.238,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-12-22,2027-06-20
 76.139.248.146,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-11-02,2027-06-20
 76.139.61.117,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-11-18,2027-06-20
 76.14.185.67,honeypot,6 requests to a decoy URL,,US,11404,Wave Broadband,2026-10-13,2027-06-20
 76.142.112.12,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-31,2027-06-20
+76.142.232.223,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-12-22,2027-06-20
 76.148.218.102,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-11,2027-06-20
 76.155.207.149,honeypot,5 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-14,2027-06-20
 76.158.142.110,manual,blocked by an operator,,US,7922,"Comcast Cable Communications, LLC",2026-09-20,2027-06-20
 76.158.229.159,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-13,2027-06-20
 76.16.72.146,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-16,2027-06-20
+76.164.111.149,honeypot,6 requests to a decoy URL,,US,6300,Fidium,2026-12-22,2027-06-20
 76.170.251.144,honeypot,6 requests to a decoy URL,,US,20001,Charter Communications Inc,2026-10-11,2027-06-20
 76.174.139.234,honeypot,5 requests to a decoy URL,,US,20001,Charter Communications Inc,2026-10-30,2027-06-20
 76.174.17.120,honeypot,50 requests to a decoy URL,,US,20001,Charter Communications Inc,2026-10-11,2027-06-20
@@ -209798,6 +209926,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 76.36.196.150,honeypot,6 requests to a decoy URL,,US,11426,Charter Communications Inc,2026-10-13,2027-06-20
 76.36.203.91,honeypot,6 requests to a decoy URL,,US,11426,Charter Communications Inc,2026-10-13,2027-06-20
 76.36.254.131,honeypot,5 requests to a decoy URL,,US,11426,Charter Communications Inc,2026-11-13,2027-06-20
+76.36.34.31,honeypot,6 requests to a decoy URL,,US,11426,Charter Communications Inc,2026-12-22,2027-06-20
 76.37.153.147,honeypot,5 requests to a decoy URL,,US,11351,Charter Communications Inc,2026-10-11,2027-06-20
 76.38.135.25,honeypot,6 requests to a decoy URL,,US,11351,Charter Communications Inc,2026-10-11,2027-06-20
 76.38.21.71,honeypot,5 requests to a decoy URL,,US,11426,Charter Communications Inc,2026-10-11,2027-06-20
@@ -209821,6 +209950,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 76.89.35.175,manual,blocked by an operator,,US,11955,Charter Communications Inc,2026-09-20,2027-06-20
 76.98.211.61,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-10-13,2027-06-20
 76.99.107.176,honeypot,6 requests to a decoy URL,,US,7922,"Comcast Cable Communications, LLC",2026-12-02,2027-06-20
+77.100.217.69,honeypot,6 requests to a decoy URL,,GB,5089,Virgin Media,2026-12-22,2027-06-20
 77.100.223.39,honeypot,15 requests to a decoy URL,,GB,5089,Virgin Media,2026-11-02,2027-06-20
 77.101.234.68,honeypot,36 requests to a decoy URL,,GB,5089,Virgin Media,2026-11-05,2027-06-20
 77.101.253.150,honeypot,6 requests to a decoy URL,,GB,5089,Virgin Media,2026-10-30,2027-06-20
@@ -210232,6 +210362,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 77.96.159.16,honeypot,6 requests to a decoy URL,,GB,5089,Virgin Media,2026-10-13,2027-06-20
 77.96.187.173,honeypot,73 requests to a decoy URL,,GB,5089,Virgin Media,2026-11-07,2027-06-20
 77.97.139.57,honeypot,5 requests to a decoy URL,,GB,5089,Virgin Media,2026-10-13,2027-06-20
+77.98.14.74,honeypot,6 requests to a decoy URL,,GB,5089,Virgin Media,2026-12-22,2027-06-20
 77.98.141.66,honeypot,7 requests to a decoy URL,,GB,5089,Virgin Media,2026-10-12,2027-06-20
 77.98.35.173,honeypot,32 requests to a decoy URL,,GB,5089,Virgin Media,2026-11-05,2027-06-20
 77.99.112.74,honeypot,14 requests to a decoy URL,,GB,5089,Virgin Media,2026-10-12,2027-06-20
@@ -212011,6 +212142,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 79.177.133.83,honeypot,5 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-10-30,2027-06-20
 79.177.135.217,honeypot,5 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-11-11,2027-06-20
 79.177.139.185,honeypot,6 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-12-21,2027-06-20
+79.177.139.60,honeypot,6 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-12-22,2027-06-20
 79.177.141.130,honeypot,23 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-10-11,2027-06-20
 79.177.145.145,honeypot,5 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-11-03,2027-06-20
 79.177.145.161,honeypot,5 requests to a decoy URL,,IL,6810,Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.,2026-10-14,2027-06-20
@@ -216825,23 +216957,23 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 85.208.191.247,honeypot,5 requests to a decoy URL,,ES,203020,HostRoyale Technologies Pvt Ltd,2026-10-20,2027-06-20
 85.208.38.9,honeypot,9 requests to a decoy URL,,IE,15502,Vodafone Ireland Limited,2026-10-14,2027-06-20
 85.208.96.193,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.194,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.194,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.195,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.196,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.197,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.198,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.199,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.198,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.199,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.200,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.201,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.201,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.202,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.203,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.204,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.205,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.205,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.206,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.207,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.208,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.208,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.209,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
-85.208.96.210,datacenter_crawler,datacenter traffic without referer across 45 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
+85.208.96.210,datacenter_crawler,datacenter traffic without referer across 44 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.211,datacenter_crawler,datacenter traffic without referer across 43 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.96.212,datacenter_crawler,datacenter traffic without referer across 42 sites,100,US,209366,SEMrush CY LTD,2026-08-25,2027-03-22
 85.208.98.55,behavior,"behavioural score 100.0: bot_no_consent, hosting_datacenter",100,US,396982,Google LLC,2026-10-12,2027-03-22
@@ -217553,6 +217685,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 86.243.195.77,honeypot,6 requests to a decoy URL,,FR,3215,Orange,2026-10-12,2027-06-20
 86.243.205.217,honeypot,38 requests to a decoy URL,,FR,3215,Orange,2026-10-11,2027-06-20
 86.243.30.212,honeypot,10 requests to a decoy URL,,FR,3215,Orange,2026-11-05,2027-06-20
+86.243.75.152,honeypot,6 requests to a decoy URL,,FR,3215,Orange,2026-12-22,2027-06-20
 86.244.178.142,honeypot,120 requests to a decoy URL,,FR,3215,Orange,2026-11-05,2027-06-20
 86.244.181.51,honeypot,10 requests to a decoy URL,,FR,3215,Orange,2026-10-11,2027-06-20
 86.244.193.123,honeypot,28 requests to a decoy URL,,FR,3215,Orange,2026-10-11,2027-06-20
@@ -217934,7 +218067,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 86.38.98.47,user_agent_rotation,220 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-11-02,2027-03-22
 86.38.98.52,vulnerability_scan,12 distinct exploit paths requested; 123 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-10-07,2028-06-22
 86.38.98.57,user_agent_rotation,65 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-12-20,2027-03-22
-86.38.98.67,user_agent_rotation,192 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-12-22,2027-03-22
+86.38.98.67,user_agent_rotation,193 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-12-22,2027-03-22
 86.38.98.7,user_agent_rotation,162 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-10-16,2027-03-22
 86.38.98.74,user_agent_rotation,197 distinct User-Agents from the same address,100,DE,209854,Cyberzone S.A.,2026-10-18,2027-03-22
 86.38.98.9,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,DE,209854,Cyberzone S.A.,2026-11-02,2027-03-22
@@ -219777,6 +219910,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 87.255.16.255,honeypot,20 requests to a decoy URL,,RU,35810,Big Telecom JSC,2026-10-11,2027-06-20
 87.255.211.197,honeypot,28 requests to a decoy URL,,KZ,41798,JSC Transtelecom,2026-10-11,2027-06-20
 87.255.211.202,honeypot,12 requests to a decoy URL,,KZ,41798,JSC Transtelecom,2026-10-11,2027-06-20
+87.255.211.57,honeypot,5 requests to a decoy URL,,KZ,41798,JSC Transtelecom,2026-12-22,2027-06-20
 87.255.78.161,honeypot,8 requests to a decoy URL,,MD,15836,Arax-Impex s.r.l.,2026-11-02,2027-06-20
 87.26.1.28,behavior,"behavioural score 100.0: pagination, rpm_very_high",82.5,IT,3269,TIM,2026-12-09,2028-06-09
 87.4.130.41,behavior,"behavioural score 100.0: one_shot_pages, high_host_path_entropy",100,IT,3269,TIM,2026-12-03,2027-01-21
@@ -233446,7 +233580,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 89.93.9.136,honeypot,5 requests to a decoy URL,,FR,5410,Bouygues Telecom SA,2026-10-12,2027-06-20
 89.93.96.231,honeypot,17 requests to a decoy URL,,FR,5410,Bouygues Telecom SA,2026-10-14,2027-06-20
 89.93.98.18,honeypot,5 requests to a decoy URL,,FR,5410,Bouygues Telecom SA,2026-11-03,2027-06-20
-89.97.172.13,vulnerability_scan,5 distinct exploit paths requested,100,IT,12874,Fastweb,2026-12-03,2028-06-22
+89.97.172.13,vulnerability_scan,5 distinct exploit paths requested,44,IT,12874,Fastweb,2026-12-03,2028-06-22
 89.98.171.62,manual,blocked by an operator,,NL,33915,Vodafone Libertel B.V.,2026-10-06,2027-06-20
 9.141.30.218,vulnerability_scan,6 distinct exploit paths requested,100,DE,8075,Microsoft Corporation,2026-11-14,2028-06-22
 9.151.206.103,honeypot,12 requests to a decoy URL,,US,46635,Contact Consumers,2026-11-18,2027-06-20
@@ -235561,6 +235695,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 94.128.82.18,honeypot,7 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-11,2027-06-20
 94.128.86.60,honeypot,6 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-13,2027-06-20
 94.128.87.103,honeypot,5 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-11-14,2027-05-13
+94.129.156.11,honeypot,5 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-12-22,2027-06-20
 94.129.159.175,honeypot,5 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-11-01,2027-06-20
 94.129.164.49,honeypot,6 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-12,2027-06-20
 94.129.166.203,honeypot,10 requests to a decoy URL,,KW,47589,Kuwait Telecommunications Company K.S.C.C.,2026-10-12,2027-06-20
@@ -237293,6 +237428,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 94.229.25.183,honeypot,30 requests to a decoy URL,,RU,61436,INTEX ltd.,2026-10-11,2027-06-20
 94.229.27.192,honeypot,19 requests to a decoy URL,,RU,61436,INTEX ltd.,2026-10-11,2027-06-20
 94.23.181.131,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,FR,16276,OVH SAS,2026-12-21,2027-03-22
+94.23.181.132,behavior,"behavioural score 100.0: pagination, hosting_datacenter",100,FR,16276,OVH SAS,2026-12-22,2027-03-22
 94.23.181.133,behavior,"behavioural score 100.0: hosting_datacenter, high_host_path_entropy",100,FR,16276,OVH SAS,2026-12-21,2027-03-22
 94.230.35.83,honeypot,15 requests to a decoy URL,,RU,48475,Closed Joint Stock Company Oskolnet,2026-10-30,2027-06-20
 94.231.132.193,honeypot,10 requests to a decoy URL,,RU,49136,Telenet Ltd.,2026-10-11,2027-06-20
@@ -239128,6 +239264,7 @@ ip,category,reason,score,country,asn,as_org,first_blocked,expires
 98.97.169.150,honeypot,5 requests to a decoy URL,,KE,14593,Space Exploration Technologies Corporation,2026-10-12,2027-06-20
 98.97.169.166,honeypot,41 requests to a decoy URL,,KE,14593,Space Exploration Technologies Corporation,2026-10-11,2027-06-20
 98.97.171.77,honeypot,6 requests to a decoy URL,,CD,14593,Space Exploration Technologies Corporation,2026-10-11,2027-06-20
+98.97.179.147,honeypot,5 requests to a decoy URL,,MX,14593,Space Exploration Technologies Corporation,2026-12-22,2027-06-20
 98.97.179.189,honeypot,25 requests to a decoy URL,,MX,14593,Space Exploration Technologies Corporation,2026-10-11,2027-06-20
 98.97.43.191,honeypot,7 requests to a decoy URL,,US,14593,Space Exploration Technologies Corporation,2026-10-30,2027-06-20
 98.97.73.18,honeypot,6 requests to a decoy URL,,SD,14593,Space Exploration Technologies Corporation,2026-11-21,2027-05-20

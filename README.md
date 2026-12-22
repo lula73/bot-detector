@@ -6,9 +6,9 @@ high-traffic Italian news websites and blocked there.
 
 | | |
 |---|---|
-| Addresses | **239,235** |
+| Addresses | **239,372** |
 | Networks | **1,720** |
-| Last update | 2026-12-22 15:08 UTC |
+| Last update | 2026-12-22 15:30 UTC |
 | Update frequency | once a day |
 
 This is the list we block with ourselves, published as it is. Use it the same
@@ -51,12 +51,12 @@ on them. The count is the number of entries in today's list.
 | Category | Addresses | Meaning |
 |---|---|---|
 | `vulnerability_scan` | 2,850 | Probed for files and endpoints only an attacker asks for: `.env` and other configuration files, `.git/`, database dumps and backups, admin panels, WordPress internals, web shells |
-| `honeypot` | 196,367 | Requested a decoy URL: one that no page links to and no reader reaches |
+| `honeypot` | 196,500 | Requested a decoy URL: one that no page links to and no reader reaches |
 | `user_agent_rotation` | 2,312 | One address presenting itself as many different browsers |
 | `http_tool` | 253 | Scripted HTTP client or headless browser, from a datacenter network |
 | `no_user_agent` | 42 | Requests with no User-Agent at all, from a datacenter network |
-| `datacenter_crawler` | 7,815 | Datacenter address crawling across many of our sites |
-| `behavior` | 15,779 | No single signal: the overall behaviour scored as a bot (see `score`) |
+| `datacenter_crawler` | 7,816 | Datacenter address crawling across many of our sites |
+| `behavior` | 15,782 | No single signal: the overall behaviour scored as a bot (see `score`) |
 | `manual` | 13,817 | Blocked by an operator |
 | `network` | 1,720 | Whole network blocked by an operator |
 | `legacy` | 0 | Carried over from the previous version of this list |
@@ -74,15 +74,15 @@ Top countries:
 
 | Country | Addresses |
 |---|---|
-| US | 92,779 |
-| BR | 27,678 |
-| FR | 8,841 |
+| US | 92,793 |
+| BR | 27,710 |
+| FR | 8,843 |
 | SG | 7,814 |
 | DE | 6,975 |
-| VN | 6,488 |
-| AR | 5,887 |
-| RU | 5,776 |
-| GB | 4,478 |
+| VN | 6,491 |
+| AR | 5,897 |
+| RU | 5,778 |
+| GB | 4,480 |
 | HK | 3,393 |
 
 You can build a stricter list of your own from the CSV, for instance only
